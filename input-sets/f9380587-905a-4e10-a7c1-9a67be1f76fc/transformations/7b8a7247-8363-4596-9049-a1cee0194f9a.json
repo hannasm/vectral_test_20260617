@@ -1,0 +1,29 @@
+{
+  "id": "7b8a7247-8363-4596-9049-a1cee0194f9a",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "building a snowman - snow + sand = building a sandcastle",
+  "code": "building a snowman - snow + sand = building a sandcastle",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "a9fc374e-e038-444f-9258-ed9082aa2487"
+    },
+    {
+      "sign": -1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    },
+    {
+      "sign": 1,
+      "tokenId": "e4ccdab9-46da-4611-8a6c-a1d5b787376f"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "0da74a3f-c3cf-402c-801f-dfb1d95f8f84"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-02T03:40:44.859Z",
+  "schemaVersion": 1
+}

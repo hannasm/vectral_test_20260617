@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "id": "e4a46dc6-9bfc-4abf-9c11-21c9d32b4b07",
+  "scoringSystemId": "weighted-l2-residual",
+  "label": "Weighted L2 Residual",
+  "params": {},
+  "createdAt": "2026-06-10T02:20:45.782Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a"
+}

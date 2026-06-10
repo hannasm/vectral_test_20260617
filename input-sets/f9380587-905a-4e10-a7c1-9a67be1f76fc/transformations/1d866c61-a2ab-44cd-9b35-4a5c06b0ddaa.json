@@ -1,0 +1,25 @@
+{
+  "id": "1d866c61-a2ab-44cd-9b35-4a5c06b0ddaa",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "snow + angel = snow angel",
+  "code": "snow + angel = snow angel",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    },
+    {
+      "sign": 1,
+      "tokenId": "88a50fd6-649d-436a-b03f-65b458ef0f61"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "942beab6-4739-4a93-84ab-122876ebd0ab"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-02T03:40:27.272Z",
+  "schemaVersion": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aaefbe2c-4c98-437a-b391-a86dd54407f4",
+  "inputSetId": "cde0082a-3103-4b3f-a90f-a14c3b953347",
+  "modelId": "cohere/embed-english-v3.0",
+  "dimensions": 1024,
+  "encodingFormat": "float",
+  "createdAt": "2026-05-29T10:12:12.793Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "status": "failed",
+  "schemaVersion": 1,
+  "error": "OpenRouter embeddings error: HTTP 400 - {\"error\":{\"message\":\"Model cohere/embed-english-v3.0 does not exist\",\"code\":400}}"
+}

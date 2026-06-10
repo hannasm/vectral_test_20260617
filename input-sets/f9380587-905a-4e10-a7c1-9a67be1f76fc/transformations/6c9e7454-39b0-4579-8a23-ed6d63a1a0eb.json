@@ -1,0 +1,29 @@
+{
+  "id": "6c9e7454-39b0-4579-8a23-ed6d63a1a0eb",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "snowboarding - snow = surfing - waves",
+  "code": "snowboarding - snow = surfing - waves",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "8e7aa61d-bb1c-491f-90a2-5a4a8a7bb854"
+    },
+    {
+      "sign": -1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "441b339b-dd9e-495d-9f47-3cdda536fa81"
+    },
+    {
+      "sign": -1,
+      "tokenId": "5bfe9a68-4b5d-40cb-927b-8cfe9226ed49"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-02T03:39:20.952Z",
+  "schemaVersion": 1
+}

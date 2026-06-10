@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "id": "4b2ea30c-99bc-49a1-97e1-d0b335aaa84a",
+  "scoringSystemId": "trajectory-lissajous-overlap",
+  "label": "Trajectory Lissajou Overlap - 256 Sample - 0.01 EPSILON",
+  "params": {
+    "epsilon": 0.01,
+    "sampleCount": 256
+  },
+  "createdAt": "2026-06-02T03:48:37.251Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a"
+}

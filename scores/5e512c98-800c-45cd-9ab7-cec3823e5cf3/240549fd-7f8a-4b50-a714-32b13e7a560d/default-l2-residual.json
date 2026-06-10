@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "inputSetId": "5e512c98-800c-45cd-9ab7-cec3823e5cf3",
+  "embeddingSetId": "240549fd-7f8a-4b50-a714-32b13e7a560d",
+  "scoringMethodId": "default-l2-residual",
+  "scoringSystemId": "l2-residual",
+  "params": {},
+  "computedAt": "2026-06-02T06:49:32.394Z",
+  "jobId": "38a79a4d-c115-4595-a0f5-454f7bed2c46",
+  "transformationScores": [
+    {
+      "transformationId": "6101d995-321b-4dc5-9594-71e8a2b477ec",
+      "score": 0.8102095390710709
+    },
+    {
+      "transformationId": "ba616d27-6b4f-439e-a332-07e22c1e2b53",
+      "score": 1.1464307612461653
+    },
+    {
+      "transformationId": "cfb1ca01-7d32-48ba-b42e-aeee64a015d9",
+      "score": 0.6948650045175775
+    }
+  ],
+  "aggregate": {
+    "total": 2.6515053048348136,
+    "mean": 0.8838351016116045
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6034505e-db74-4014-9ffd-b702a310a9d6",
+  "inputSetId": "cde0082a-3103-4b3f-a90f-a14c3b953347",
+  "modelId": "openai/text-embedding-3-small",
+  "dimensions": 1536,
+  "encodingFormat": "float",
+  "createdAt": "2026-05-29T09:29:23.678Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "status": "completed",
+  "schemaVersion": 1
+}

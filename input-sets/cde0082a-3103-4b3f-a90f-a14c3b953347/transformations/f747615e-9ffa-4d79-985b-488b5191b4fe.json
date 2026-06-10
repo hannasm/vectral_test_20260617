@@ -1,0 +1,37 @@
+{
+  "id": "f747615e-9ffa-4d79-985b-488b5191b4fe",
+  "inputSetId": "cde0082a-3103-4b3f-a90f-a14c3b953347",
+  "name": "When it rains it is wet",
+  "code": "When it rains it is wet - rain + snows - wet + snowy = When it snows it is snowy",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "50a40d80-22e7-4910-8606-b21d8864ebd0"
+    },
+    {
+      "sign": -1,
+      "tokenId": "6804673c-47e4-47af-9d53-5f36d3da5ad8"
+    },
+    {
+      "sign": 1,
+      "tokenId": "f529715c-609c-4451-a5e1-0ca6040b6963"
+    },
+    {
+      "sign": -1,
+      "tokenId": "faae485c-872a-455a-a565-274088d9e734"
+    },
+    {
+      "sign": 1,
+      "tokenId": "7d741780-ecd0-4158-8ba0-20a879961429"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "7b3ce8ee-c620-4b72-b8d8-1788f9213cd9"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-27T02:34:08.646Z",
+  "schemaVersion": 1
+}

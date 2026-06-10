@@ -1,0 +1,29 @@
+{
+  "id": "1fc21391-2863-4c5a-98a8-eb22f70662bf",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "sunny cloudy day",
+  "code": "sunny day - sunny = cloudy day - cloudy",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "84825727-8257-46f0-9c17-5d7ce87ce859"
+    },
+    {
+      "sign": -1,
+      "tokenId": "133424fe-7a2c-4d90-9b8d-8acebed2d148"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "a2d1c1bb-21c8-47b3-a447-a66575465a4a"
+    },
+    {
+      "sign": -1,
+      "tokenId": "954c4734-2e86-4244-b7fa-4917f6c41dff"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-31T07:21:42.746Z",
+  "schemaVersion": 1
+}

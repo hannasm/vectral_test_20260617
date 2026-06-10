@@ -1,0 +1,25 @@
+{
+  "id": "c30cb9c9-3b8f-496a-a099-1458f95bfda2",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "snow + fort = snow fort",
+  "code": "snow + fort = snow fort",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    },
+    {
+      "sign": 1,
+      "tokenId": "98f1302b-6f5c-46d6-bb90-0412ee51b4b1"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "078e2542-1452-4e26-a775-fc8295c8f4e5"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-02T03:40:28.663Z",
+  "schemaVersion": 1
+}

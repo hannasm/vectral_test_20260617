@@ -1,0 +1,25 @@
+{
+  "id": "7d13e48f-93af-4bdb-8302-033c88e073bd",
+  "inputSetId": "7001baf9-0064-4c2c-96de-d6d5d4bb961b",
+  "name": "snow heat rain",
+  "code": "snow + heat = rain",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "cf6b74fe-5f0a-44ba-b076-dc0a7ee47968"
+    },
+    {
+      "sign": 1,
+      "tokenId": "944bf33d-ccf6-4433-8d56-d8671ed68978"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "01e6f86c-2d9a-403d-9f74-3a2c63883109"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-30T06:34:53.690Z",
+  "schemaVersion": 1
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7e2ea2f2-171f-49ac-a689-c2070d812800",
+  "name": "Rag Lookup Test - BAD",
+  "description": "Testing RAG stuff",
+  "status": "completed",
+  "forkedFromId": "5e512c98-800c-45cd-9ab7-cec3823e5cf3",
+  "createdAt": "2026-06-03T02:11:03.776Z",
+  "completedAt": "2026-06-03T02:12:58.934Z",
+  "updatedAt": "2026-06-03T02:47:22.793Z",
+  "schemaVersion": 1
+}

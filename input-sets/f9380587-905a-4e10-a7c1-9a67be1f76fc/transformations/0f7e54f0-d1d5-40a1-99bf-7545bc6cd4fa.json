@@ -1,0 +1,21 @@
+{
+  "id": "0f7e54f0-d1d5-40a1-99bf-7545bc6cd4fa",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "heat not cold",
+  "code": "heat = not cold",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "2f5198ce-6408-4e4c-b41b-0b65b67e14e9"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "22749694-d5bd-46b1-9126-e7e8b1523a94"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-31T07:21:42.741Z",
+  "schemaVersion": 1
+}

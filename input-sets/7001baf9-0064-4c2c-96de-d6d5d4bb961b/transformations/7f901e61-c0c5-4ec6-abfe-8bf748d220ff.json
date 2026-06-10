@@ -1,0 +1,29 @@
+{
+  "id": "7f901e61-c0c5-4ec6-abfe-8bf748d220ff",
+  "inputSetId": "7001baf9-0064-4c2c-96de-d6d5d4bb961b",
+  "name": "heavy rain snow",
+  "code": "heavy rain - rain = heavy snow - snow",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "caaa65fa-348d-4396-8039-ebd2ae8ae689"
+    },
+    {
+      "sign": -1,
+      "tokenId": "01e6f86c-2d9a-403d-9f74-3a2c63883109"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "f4347f71-aa29-46bc-9147-43d523c5e55b"
+    },
+    {
+      "sign": -1,
+      "tokenId": "cf6b74fe-5f0a-44ba-b076-dc0a7ee47968"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-30T06:25:59.647Z",
+  "schemaVersion": 1
+}

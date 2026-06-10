@@ -1,0 +1,29 @@
+{
+  "id": "d0ed848a-08ad-4f29-a0f3-9e81680aa0b8",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "snowboarding - snow + desert = sandboarding",
+  "code": "snowboarding - snow + desert = sandboarding",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "8e7aa61d-bb1c-491f-90a2-5a4a8a7bb854"
+    },
+    {
+      "sign": -1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    },
+    {
+      "sign": 1,
+      "tokenId": "dd81b0bb-da2b-4f63-9806-7cf10212b7f8"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "049e2097-ef72-4540-9d95-4a222200b7e5"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-01T13:36:49.112Z",
+  "schemaVersion": 1
+}

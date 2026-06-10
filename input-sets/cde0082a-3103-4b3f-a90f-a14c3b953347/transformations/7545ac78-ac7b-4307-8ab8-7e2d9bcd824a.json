@@ -1,0 +1,29 @@
+{
+  "id": "7545ac78-ac7b-4307-8ab8-7e2d9bcd824a",
+  "inputSetId": "cde0082a-3103-4b3f-a90f-a14c3b953347",
+  "name": "raining cats and dodgs",
+  "code": "Raining cats and dogs - cats - dogs = Raining",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "f83d8824-af9d-4226-b321-f17cbae50ef4"
+    },
+    {
+      "sign": -1,
+      "tokenId": "56f73711-b452-4537-af53-81f73bc9dbb1"
+    },
+    {
+      "sign": -1,
+      "tokenId": "80300110-fc03-4fcf-abaa-79bcf7758bc4"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "8ba62dc0-c471-4540-90ef-f01bb206eed3"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-27T13:21:18.430Z",
+  "schemaVersion": 1
+}

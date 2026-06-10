@@ -1,0 +1,25 @@
+{
+  "id": "be814217-5165-4216-b863-4f5ef716d7ca",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "thunderstorm no thunder",
+  "code": "thunderstorm - thunder = rainstorm",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "194cab23-d899-44f4-a0b8-d21f1ec92aea"
+    },
+    {
+      "sign": -1,
+      "tokenId": "21dda996-5303-4b84-aafd-c6fad0e9d758"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "15249f5b-f20a-41ab-b236-927c05d4ee07"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-31T07:21:42.750Z",
+  "schemaVersion": 1
+}

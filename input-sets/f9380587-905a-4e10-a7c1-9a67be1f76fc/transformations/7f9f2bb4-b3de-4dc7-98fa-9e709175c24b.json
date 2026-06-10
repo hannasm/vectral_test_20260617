@@ -1,0 +1,29 @@
+{
+  "id": "7f9f2bb4-b3de-4dc7-98fa-9e709175c24b",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "sculpture - clay + snow = snowman",
+  "code": "sculpture - clay + snow = snowman",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "b5edbf73-8157-47bd-a6eb-0ab5ffd4f120"
+    },
+    {
+      "sign": -1,
+      "tokenId": "74d9a021-2156-4248-81de-3221caf08c0e"
+    },
+    {
+      "sign": 1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "ab3146c3-9bd3-438f-827e-90b04b15db26"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-01T13:15:51.382Z",
+  "schemaVersion": 1
+}

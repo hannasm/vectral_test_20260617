@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "id": "3dcdacec-599f-41d5-964f-734fe83cd267",
+  "scoringSystemId": "trajectory-hilbert-overlap",
+  "label": "Trajectory Hilbert Overlap - 256 Samples - 0.01 EPSILON",
+  "params": {
+    "epsilon": 0.01,
+    "sampleCount": 256
+  },
+  "createdAt": "2026-06-02T03:46:11.369Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a"
+}

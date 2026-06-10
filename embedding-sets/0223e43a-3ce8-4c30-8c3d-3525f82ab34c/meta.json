@@ -1,0 +1,11 @@
+{
+  "id": "0223e43a-3ce8-4c30-8c3d-3525f82ab34c",
+  "inputSetId": "48c57aec-ea77-44b0-9808-41cd0135cec3",
+  "modelId": "nvidia/llama-nemotron-embed-vl-1b-v2:free",
+  "dimensions": 1536,
+  "encodingFormat": "float",
+  "createdAt": "2026-06-03T03:52:40.269Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "status": "completed",
+  "schemaVersion": 1
+}

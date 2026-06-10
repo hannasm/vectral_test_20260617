@@ -1,0 +1,29 @@
+{
+  "id": "8b27002a-9323-4b5d-99ff-e9d789cc7a9f",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "rain snow storm",
+  "code": "rain storm - rain = snowstorm - snow",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "20a8a567-84ad-47d3-b9f3-35ceee07d11f"
+    },
+    {
+      "sign": -1,
+      "tokenId": "4bac3d31-908e-4545-afb1-3245b5922160"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "4b5dda52-57e8-4e27-898d-d3eda7662634"
+    },
+    {
+      "sign": -1,
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-05-31T07:21:42.757Z",
+  "schemaVersion": 1
+}

@@ -1,0 +1,11 @@
+{
+  "id": "48c57aec-ea77-44b0-9808-41cd0135cec3",
+  "name": "Rag Lookup Test #2",
+  "description": "Testing RAG stuff",
+  "status": "completed",
+  "forkedFromId": "5e512c98-800c-45cd-9ab7-cec3823e5cf3",
+  "createdAt": "2026-06-03T02:47:24.996Z",
+  "completedAt": "2026-06-03T02:48:31.720Z",
+  "updatedAt": "2026-06-03T02:48:31.720Z",
+  "schemaVersion": 1
+}

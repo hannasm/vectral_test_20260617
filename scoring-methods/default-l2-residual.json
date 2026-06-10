@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "id": "default-l2-residual",
+  "scoringSystemId": "l2-residual",
+  "label": "L2 Residual (default)",
+  "description": "Default squared magnitude of the difference vector between left-hand and right-hand side sums.",
+  "params": {},
+  "createdAt": "2026-06-01T02:29:00.505Z",
+  "createdBy": "system"
+}

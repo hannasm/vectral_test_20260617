@@ -1,0 +1,29 @@
+{
+  "id": "c41fe3d0-caa0-4269-a022-e3156b8d04bd",
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "name": "surfing - hot + cold = snowboarding",
+  "code": "surfing - hot + cold = snowboarding",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "441b339b-dd9e-495d-9f47-3cdda536fa81"
+    },
+    {
+      "sign": -1,
+      "tokenId": "bd8be4f5-bc04-4125-b5c3-99c18da77af7"
+    },
+    {
+      "sign": 1,
+      "tokenId": "a725943d-f7d0-4b21-8881-3b35b52eb3e1"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "8e7aa61d-bb1c-491f-90a2-5a4a8a7bb854"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-01T13:15:29.278Z",
+  "schemaVersion": 1
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 2,
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "embeddingSetId": "346c7a3d-bef7-4f09-974c-ccfd4b61c412",
+  "scoringMethodId": "f248b07b-9d93-44ae-8f10-c2b367b0166c",
+  "scoringSystemId": "weighted-l2-residual",
+  "params": {},
+  "computedAt": "2026-06-11T15:02:03.561Z",
+  "jobId": "a5734b65-0ce2-419e-8571-8c6178045082",
+  "transformationScores": [
+    {
+      "transformationId": "7b8a7247-8363-4596-9049-a1cee0194f9a",
+      "score": 0.49855398984033694
+    },
+    {
+      "transformationId": "c30cb9c9-3b8f-496a-a099-1458f95bfda2",
+      "score": 0.5771650587282838
+    },
+    {
+      "transformationId": "1d866c61-a2ab-44cd-9b35-4a5c06b0ddaa",
+      "score": 0.6287919195167845
+    },
+    {
+      "transformationId": "6c9e7454-39b0-4579-8a23-ed6d63a1a0eb",
+      "score": 0.9816134900053675
+    },
+    {
+      "transformationId": "a489b1a3-cfe6-435a-a9c0-0d672a3ae7d4",
+      "score": 0.38720638532923507
+    },
+    {
+      "transformationId": "028c53a2-9546-477b-93fa-4dc04ffd8c53",
+      "score": 0.4058105071400835
+    },
+    {
+      "transformationId": "52c85b57-cff0-491c-8847-4cd994768217",
+      "score": 0.6034956478786986
+    },
+    {
+      "transformationId": "8f8e22e5-f303-400d-930b-c927e189b7d6",
+      "score": 0.5734617544205731
+    },
+    {
+      "transformationId": "d0ed848a-08ad-4f29-a0f3-9e81680aa0b8",
+      "score": 0.4633334386047388
+    },
+    {
+      "transformationId": "73d16ee2-62ed-48fc-960f-8808e4b2db10",
+      "score": 0.48987938248237617
+    },
+    {
+      "transformationId": "0daef045-a6ae-47d1-aa8b-a9c9edf4633a",
+      "score": 0.6019518093375613
+    },
+    {
+      "transformationId": "2ba10ba1-17dd-4c1e-a5d9-7a97ac08417b",
+      "score": 0.6579250893613496
+    },
+    {
+      "transformationId": "9ef103a8-6241-4683-b9bf-2aa9a5a89f60",
+      "score": 0.6154984487461701
+    },
+    {
+      "transformationId": "7f9f2bb4-b3de-4dc7-98fa-9e709175c24b",
+      "score": 0.6500256214567087
+    },
+    {
+      "transformationId": "c41fe3d0-caa0-4269-a022-e3156b8d04bd",
+      "score": 0.6617544939295981
+    },
+    {
+      "transformationId": "5444bdea-1158-4c4e-a88b-e9915547dd5d",
+      "score": 0.46150043140794583
+    },
+    {
+      "transformationId": "65ba143f-ceeb-426d-9f8f-3db89cd1d7aa",
+      "score": 0.38053171033869654
+    },
+    {
+      "transformationId": "970d5888-686d-4550-b565-b4360468ec55",
+      "score": 0.1519477460946254
+    },
+    {
+      "transformationId": "8b27002a-9323-4b5d-99ff-e9d789cc7a9f",
+      "score": 0.46665473227691223
+    },
+    {
+      "transformationId": "18b28ee2-2dc9-407a-8f85-2995c0467edb",
+      "score": 0.5326329159310214
+    },
+    {
+      "transformationId": "17604e02-3f40-40a8-81ba-acf16b5a8a2e",
+      "score": 0.5123288032968867
+    },
+    {
+      "transformationId": "be814217-5165-4216-b863-4f5ef716d7ca",
+      "score": 0.42930983266385636
+    },
+    {
+      "transformationId": "de29f818-6c4f-400d-bf3c-65aa4cf537b8",
+      "score": 0.6030656913840174
+    },
+    {
+      "transformationId": "1fc21391-2863-4c5a-98a8-eb22f70662bf",
+      "score": 0.18876819276044285
+    },
+    {
+      "transformationId": "262f1a99-be51-41d0-8749-a68d39ba1a58",
+      "score": 0.15572136404531453
+    },
+    {
+      "transformationId": "69dfb069-e0f9-4ec7-8f51-8b597d0979e2",
+      "score": 0.5385212391141606
+    },
+    {
+      "transformationId": "a8a4043e-4954-46f1-8248-138f8b9946b8",
+      "score": 0.6764681432846102
+    },
+    {
+      "transformationId": "fa0d4c69-0969-4979-95a7-65e566af4ff3",
+      "score": 0.5549737795019345
+    },
+    {
+      "transformationId": "dfa096a6-8bfd-45c5-b37b-ca36d13a909b",
+      "score": 0.7385450726406334
+    },
+    {
+      "transformationId": "0f7e54f0-d1d5-40a1-99bf-7545bc6cd4fa",
+      "score": 1.2716372198411925
+    },
+    {
+      "transformationId": "12f7470a-ca71-4628-89b1-870ea8a942c6",
+      "score": 1.2149890162789276
+    },
+    {
+      "transformationId": "d56d2096-3983-4a41-8a63-f68ca426a300",
+      "score": 1.0804785927203617
+    }
+  ],
+  "aggregate": {
+    "total": 18.754541520359407,
+    "mean": 0.5860794225112315
+  }
+}

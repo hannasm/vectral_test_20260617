@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "id": "default-unconstrained-weighted-l2-residual",
+  "scoringSystemId": "unconstrained-weighted-l2-residual",
+  "label": "Unconstrained Weighted L2 Residual (default)",
+  "description": "Default squared L2 residual error after optimizing unconstrained weights of LHS terms to fit RHS target sum.",
+  "params": {},
+  "createdAt": "2026-06-11T14:53:33.672Z",
+  "createdBy": "system"
+}

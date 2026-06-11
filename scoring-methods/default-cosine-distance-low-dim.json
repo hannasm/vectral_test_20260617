@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "id": "default-cosine-distance-low-dim",
+  "scoringSystemId": "cosine-distance-low-dim",
+  "label": "Cosine Distance Low-Dim (default)",
+  "description": "Default cosine distance (1 - cosine similarity) in 2D PCA projected space.",
+  "params": {},
+  "createdAt": "2026-06-11T14:05:20.700Z",
+  "createdBy": "system"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "0d1c2156-e562-4268-8216-e2f4e1a0469e",
+  "name": "Fork of Rag Lookup Test #2",
+  "description": "Testing RAG stuff",
+  "status": "mutable",
+  "forkedFromId": "48c57aec-ea77-44b0-9808-41cd0135cec3",
+  "createdAt": "2026-06-11T14:59:02.219Z",
+  "completedAt": null,
+  "updatedAt": "2026-06-11T14:59:02.219Z",
+  "schemaVersion": 1
+}

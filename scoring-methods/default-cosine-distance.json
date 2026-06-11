@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "id": "default-cosine-distance",
+  "scoringSystemId": "cosine-distance",
+  "label": "Cosine Distance (default)",
+  "description": "Default cosine distance (1 - cosine similarity) between left-hand and right-hand side sums.",
+  "params": {},
+  "createdAt": "2026-06-11T14:05:20.699Z",
+  "createdBy": "system"
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 2,
+  "inputSetId": "f9380587-905a-4e10-a7c1-9a67be1f76fc",
+  "embeddingSetId": "346c7a3d-bef7-4f09-974c-ccfd4b61c412",
+  "scoringMethodId": "default-cosine-distance",
+  "scoringSystemId": "cosine-distance",
+  "params": {},
+  "computedAt": "2026-06-11T15:03:54.410Z",
+  "jobId": "18f71365-421f-4850-9fc3-447ded585cb2",
+  "transformationScores": [
+    {
+      "transformationId": "7b8a7247-8363-4596-9049-a1cee0194f9a",
+      "score": 0.344870034320903
+    },
+    {
+      "transformationId": "c30cb9c9-3b8f-496a-a099-1458f95bfda2",
+      "score": 0.341831408152253
+    },
+    {
+      "transformationId": "1d866c61-a2ab-44cd-9b35-4a5c06b0ddaa",
+      "score": 0.36824867985115517
+    },
+    {
+      "transformationId": "6c9e7454-39b0-4579-8a23-ed6d63a1a0eb",
+      "score": 0.6106925575075313
+    },
+    {
+      "transformationId": "a489b1a3-cfe6-435a-a9c0-0d672a3ae7d4",
+      "score": 0.289605944167289
+    },
+    {
+      "transformationId": "028c53a2-9546-477b-93fa-4dc04ffd8c53",
+      "score": 0.2580478651764435
+    },
+    {
+      "transformationId": "52c85b57-cff0-491c-8847-4cd994768217",
+      "score": 0.3804408587462723
+    },
+    {
+      "transformationId": "8f8e22e5-f303-400d-930b-c927e189b7d6",
+      "score": 0.45723076814966324
+    },
+    {
+      "transformationId": "d0ed848a-08ad-4f29-a0f3-9e81680aa0b8",
+      "score": 0.47738568925424685
+    },
+    {
+      "transformationId": "73d16ee2-62ed-48fc-960f-8808e4b2db10",
+      "score": 0.38344051180221306
+    },
+    {
+      "transformationId": "0daef045-a6ae-47d1-aa8b-a9c9edf4633a",
+      "score": 0.43986399889263705
+    },
+    {
+      "transformationId": "2ba10ba1-17dd-4c1e-a5d9-7a97ac08417b",
+      "score": 0.551215301623365
+    },
+    {
+      "transformationId": "9ef103a8-6241-4683-b9bf-2aa9a5a89f60",
+      "score": 0.5103163650355269
+    },
+    {
+      "transformationId": "7f9f2bb4-b3de-4dc7-98fa-9e709175c24b",
+      "score": 0.5476716811478974
+    },
+    {
+      "transformationId": "c41fe3d0-caa0-4269-a022-e3156b8d04bd",
+      "score": 0.5466378416452287
+    },
+    {
+      "transformationId": "5444bdea-1158-4c4e-a88b-e9915547dd5d",
+      "score": 0.8059678114676122
+    },
+    {
+      "transformationId": "65ba143f-ceeb-426d-9f8f-3db89cd1d7aa",
+      "score": 0.27982474843959027
+    },
+    {
+      "transformationId": "970d5888-686d-4550-b565-b4360468ec55",
+      "score": 0.23302496943031026
+    },
+    {
+      "transformationId": "8b27002a-9323-4b5d-99ff-e9d789cc7a9f",
+      "score": 0.4691947208654089
+    },
+    {
+      "transformationId": "18b28ee2-2dc9-407a-8f85-2995c0467edb",
+      "score": 0.45325551975375866
+    },
+    {
+      "transformationId": "17604e02-3f40-40a8-81ba-acf16b5a8a2e",
+      "score": 0.4681195455183522
+    },
+    {
+      "transformationId": "be814217-5165-4216-b863-4f5ef716d7ca",
+      "score": 0.7259227694937962
+    },
+    {
+      "transformationId": "de29f818-6c4f-400d-bf3c-65aa4cf537b8",
+      "score": 0.522133925088462
+    },
+    {
+      "transformationId": "1fc21391-2863-4c5a-98a8-eb22f70662bf",
+      "score": 0.3585388775067099
+    },
+    {
+      "transformationId": "262f1a99-be51-41d0-8749-a68d39ba1a58",
+      "score": 0.2775382840615285
+    },
+    {
+      "transformationId": "69dfb069-e0f9-4ec7-8f51-8b597d0979e2",
+      "score": 0.37389422443106246
+    },
+    {
+      "transformationId": "a8a4043e-4954-46f1-8248-138f8b9946b8",
+      "score": 0.38531280292300185
+    },
+    {
+      "transformationId": "fa0d4c69-0969-4979-95a7-65e566af4ff3",
+      "score": 0.33101427998814303
+    },
+    {
+      "transformationId": "dfa096a6-8bfd-45c5-b37b-ca36d13a909b",
+      "score": 0.44272860544214887
+    },
+    {
+      "transformationId": "0f7e54f0-d1d5-40a1-99bf-7545bc6cd4fa",
+      "score": 0.635661689830858
+    },
+    {
+      "transformationId": "12f7470a-ca71-4628-89b1-870ea8a942c6",
+      "score": 0.6069299162056003
+    },
+    {
+      "transformationId": "d56d2096-3983-4a41-8a63-f68ca426a300",
+      "score": 0.7880414187890893
+    }
+  ],
+  "aggregate": {
+    "total": 14.664603614708053,
+    "mean": 0.45826886295962665
+  }
+}

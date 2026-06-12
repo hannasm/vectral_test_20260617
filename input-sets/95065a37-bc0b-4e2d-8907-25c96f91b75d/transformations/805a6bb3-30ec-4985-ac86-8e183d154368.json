@@ -1,0 +1,24 @@
+{
+  "id": "805a6bb3-30ec-4985-ac86-8e183d154368",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "rag: sports = surfing",
+  "code": "sports = surfing",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "4a3f9abb-8e8d-40da-a605-94ce966be76f"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "bfc0132a-dbc7-471e-b98a-20d83789510a"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:27:44.725Z",
+  "schemaVersion": 1,
+  "isRagLookup": true,
+  "ragChunkTokenId": "bfc0132a-dbc7-471e-b98a-20d83789510a",
+  "ragQueryTokenId": "4a3f9abb-8e8d-40da-a605-94ce966be76f"
+}

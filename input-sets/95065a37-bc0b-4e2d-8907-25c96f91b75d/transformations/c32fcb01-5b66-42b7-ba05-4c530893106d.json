@@ -1,0 +1,22 @@
+{
+  "id": "c32fcb01-5b66-42b7-ba05-4c530893106d",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: weather = hot weather",
+  "code": "weather = hot weather",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "b5709802-6dd0-4401-bf66-e72f8b98bd83"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "b86798d5-e785-4ea7-993f-dee92f40b8a7"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:29:14.952Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "b86798d5-e785-4ea7-993f-dee92f40b8a7"
+}

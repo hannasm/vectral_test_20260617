@@ -1,0 +1,22 @@
+{
+  "id": "f61376ea-b997-4898-91b5-ef78b74b068d",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: What about a snowman = building a snowman",
+  "code": "What about a snowman = building a snowman",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "38af3f4d-dae1-4186-8dc5-4643612396d8"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "bd43090e-cc68-48ec-bf9e-33c202de8cd3"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T03:37:27.219Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "bd43090e-cc68-48ec-bf9e-33c202de8cd3"
+}

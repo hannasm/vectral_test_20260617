@@ -1,0 +1,40 @@
+{
+  "id": "cf52f7a9-9d45-497b-88aa-85c663ce7839",
+  "timestamp": "2026-06-12T12:10:02.682Z",
+  "embeddingSetId": "0e9e1261-aa7a-41b7-ac8d-a02b50948f7d",
+  "algorithmId": "hlabf",
+  "queryText": "where are the dogs?",
+  "queryVectorNormSq": 0.9999997910751092,
+  "queryVectorDim": 3072,
+  "totalEmbeddingRecords": 58,
+  "totalInputTokens": 58,
+  "totalTransformations": 32,
+  "limit": 5,
+  "results": [
+    {
+      "tokenId": "41d69a3d-8469-46b4-b8cb-e2f0998a3d07",
+      "score": 0.39067471909722723,
+      "latencyMs": 17.63860000006389
+    },
+    {
+      "tokenId": "da711b68-927e-47cb-b88c-88e88dc583e4",
+      "score": 0.6675036053731808,
+      "latencyMs": 17.63860000006389
+    },
+    {
+      "tokenId": "dd81b0bb-da2b-4f63-9806-7cf10212b7f8",
+      "score": 0.7721994827034836,
+      "latencyMs": 17.63860000006389
+    },
+    {
+      "tokenId": "a2d1c1bb-21c8-47b3-a447-a66575465a4a",
+      "score": 0.7802919448838534,
+      "latencyMs": 17.63860000006389
+    },
+    {
+      "tokenId": "4fe7bb45-9810-43b2-a705-566d620c8811",
+      "score": 0.7831266034100915,
+      "latencyMs": 17.63860000006389
+    }
+  ]
+}

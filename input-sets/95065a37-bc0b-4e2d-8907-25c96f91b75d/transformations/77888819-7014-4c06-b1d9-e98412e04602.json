@@ -1,0 +1,24 @@
+{
+  "id": "77888819-7014-4c06-b1d9-e98412e04602",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "rag: weather = cold weather",
+  "code": "weather = cold weather",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "b5709802-6dd0-4401-bf66-e72f8b98bd83"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "3f126625-1981-42df-bddb-02b903d705c4"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:29:17.398Z",
+  "schemaVersion": 1,
+  "isRagLookup": true,
+  "ragChunkTokenId": "3f126625-1981-42df-bddb-02b903d705c4",
+  "ragQueryTokenId": "b5709802-6dd0-4401-bf66-e72f8b98bd83"
+}

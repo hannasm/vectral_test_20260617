@@ -1,0 +1,22 @@
+{
+  "id": "0340bc09-6c56-4dee-94f0-904bf9e6cbad",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: weather = rainy day",
+  "code": "weather = rainy day",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "b5709802-6dd0-4401-bf66-e72f8b98bd83"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "964c1896-2d24-40ce-8540-ec33822493be"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:29:20.249Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "964c1896-2d24-40ce-8540-ec33822493be"
+}

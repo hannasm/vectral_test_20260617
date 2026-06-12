@@ -1,0 +1,22 @@
+{
+  "id": "d6eeb568-5f01-43d9-a748-40ec4e9e1496",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: When will it rain = When it rains it is wet",
+  "code": "When will it rain = When it rains it is wet",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "e4228de3-aada-40a4-8bbe-fb78847957b9"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "79e2c2c3-87ce-4577-9705-7a3c16f87431"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:09:21.835Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "79e2c2c3-87ce-4577-9705-7a3c16f87431"
+}

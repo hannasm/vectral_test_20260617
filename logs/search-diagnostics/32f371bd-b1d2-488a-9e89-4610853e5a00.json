@@ -1,0 +1,40 @@
+{
+  "id": "32f371bd-b1d2-488a-9e89-4610853e5a00",
+  "timestamp": "2026-06-12T12:28:13.339Z",
+  "embeddingSetId": "0e9e1261-aa7a-41b7-ac8d-a02b50948f7d",
+  "algorithmId": "brute-force",
+  "queryText": "sports",
+  "queryVectorNormSq": 1.0000001498693882,
+  "queryVectorDim": 3072,
+  "totalEmbeddingRecords": 58,
+  "totalInputTokens": 58,
+  "totalTransformations": 32,
+  "limit": 5,
+  "results": [
+    {
+      "tokenId": "8e7aa61d-bb1c-491f-90a2-5a4a8a7bb854",
+      "score": 0.6555863097720118,
+      "latencyMs": 60.675800000084564
+    },
+    {
+      "tokenId": "441b339b-dd9e-495d-9f47-3cdda536fa81",
+      "score": 0.6604450581003583,
+      "latencyMs": 60.675800000084564
+    },
+    {
+      "tokenId": "bd8be4f5-bc04-4125-b5c3-99c18da77af7",
+      "score": 0.6833023278670786,
+      "latencyMs": 60.675800000084564
+    },
+    {
+      "tokenId": "41d69a3d-8469-46b4-b8cb-e2f0998a3d07",
+      "score": 0.7201729766973243,
+      "latencyMs": 60.675800000084564
+    },
+    {
+      "tokenId": "db3a0f45-42ef-4fce-9c7b-8c82e875f0a9",
+      "score": 0.7228096124927331,
+      "latencyMs": 60.675800000084564
+    }
+  ]
+}

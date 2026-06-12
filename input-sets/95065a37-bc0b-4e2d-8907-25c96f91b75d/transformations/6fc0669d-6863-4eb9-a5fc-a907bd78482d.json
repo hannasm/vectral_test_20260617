@@ -1,0 +1,30 @@
+{
+  "id": "6fc0669d-6863-4eb9-a5fc-a907bd78482d",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: I have seasonal allerg... = summer",
+  "code": "I have seasonal allergies. + I don't remember what the seasons are though. + Which seasons are causing my seasonal allergies? = summer",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "e008ee5e-0f2d-4010-93ba-6f17670994ab"
+    },
+    {
+      "sign": 1,
+      "tokenId": "ea83e5e2-bcdc-4e34-9f07-1ede848eb5e4"
+    },
+    {
+      "sign": 1,
+      "tokenId": "8e69c89b-093d-4132-822d-967d55a33a90"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "55e7b53b-0ca4-4b10-b612-97aacc27e9b9"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:35:00.325Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "55e7b53b-0ca4-4b10-b612-97aacc27e9b9"
+}

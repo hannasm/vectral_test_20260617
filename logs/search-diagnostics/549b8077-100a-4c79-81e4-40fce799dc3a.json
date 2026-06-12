@@ -1,0 +1,40 @@
+{
+  "id": "549b8077-100a-4c79-81e4-40fce799dc3a",
+  "timestamp": "2026-06-12T12:29:48.526Z",
+  "embeddingSetId": "85b913a5-c4e0-4176-8a1a-04c2258a39e6",
+  "algorithmId": "subspace-routing",
+  "queryText": "weather",
+  "queryVectorNormSq": 0.9995605197896644,
+  "queryVectorDim": 3072,
+  "totalEmbeddingRecords": 58,
+  "totalInputTokens": 58,
+  "totalTransformations": 32,
+  "limit": 5,
+  "results": [
+    {
+      "tokenId": "4bac3d31-908e-4545-afb1-3245b5922160",
+      "score": 0.9002439155849373,
+      "latencyMs": 1369.4579000000376
+    },
+    {
+      "tokenId": "d4159cbc-9a77-48c1-9dec-226735fb9576",
+      "score": 0.9082278428272375,
+      "latencyMs": 1369.4579000000376
+    },
+    {
+      "tokenId": "3696d6f0-be86-4500-9953-5819add983a1",
+      "score": 0.9148749446223334,
+      "latencyMs": 1369.4579000000376
+    },
+    {
+      "tokenId": "2f5198ce-6408-4e4c-b41b-0b65b67e14e9",
+      "score": 0.9424284548520525,
+      "latencyMs": 1369.4579000000376
+    },
+    {
+      "tokenId": "cfd5e37f-9135-49d6-ac15-0f2494c95f76",
+      "score": 1.0202333279204758,
+      "latencyMs": 1369.4579000000376
+    }
+  ]
+}

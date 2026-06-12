@@ -1,0 +1,40 @@
+{
+  "id": "744ac1b3-d575-4fe4-aa93-05f97cf4f55d",
+  "timestamp": "2026-06-12T12:09:02.946Z",
+  "embeddingSetId": "0e9e1261-aa7a-41b7-ac8d-a02b50948f7d",
+  "algorithmId": "hlabf",
+  "queryText": "When will it rain",
+  "queryVectorNormSq": 0.9999999463779646,
+  "queryVectorDim": 3072,
+  "totalEmbeddingRecords": 58,
+  "totalInputTokens": 58,
+  "totalTransformations": 32,
+  "limit": 5,
+  "results": [
+    {
+      "tokenId": "dfcbd7d1-739e-42b7-bffd-2b0337951bfc",
+      "score": 0.4199766327516162,
+      "latencyMs": 13.414500000013504
+    },
+    {
+      "tokenId": "4bac3d31-908e-4545-afb1-3245b5922160",
+      "score": 0.4526288547178951,
+      "latencyMs": 13.414500000013504
+    },
+    {
+      "tokenId": "cfd5e37f-9135-49d6-ac15-0f2494c95f76",
+      "score": 0.47344455603420027,
+      "latencyMs": 13.414500000013504
+    },
+    {
+      "tokenId": "37af78fd-31fa-446c-8471-a089296dfd5a",
+      "score": 0.5055396228968504,
+      "latencyMs": 13.414500000013504
+    },
+    {
+      "tokenId": "31b8f09e-dbd6-4b65-9e3d-58c57da6c80e",
+      "score": 0.5329928251074959,
+      "latencyMs": 13.414500000013504
+    }
+  ]
+}

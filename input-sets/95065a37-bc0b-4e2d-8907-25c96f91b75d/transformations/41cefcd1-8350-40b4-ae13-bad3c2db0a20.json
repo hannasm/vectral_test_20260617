@@ -1,0 +1,22 @@
+{
+  "id": "41cefcd1-8350-40b4-ae13-bad3c2db0a20",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: When will it rain = rainy day",
+  "code": "When will it rain = rainy day",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "e4228de3-aada-40a4-8bbe-fb78847957b9"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "964c1896-2d24-40ce-8540-ec33822493be"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:09:15.128Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "964c1896-2d24-40ce-8540-ec33822493be"
+}

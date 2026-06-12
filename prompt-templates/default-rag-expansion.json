@@ -1,0 +1,8 @@
+{
+  "id": "default-rag-expansion",
+  "name": "Default RAG Expansion",
+  "template": "Translate this query into a highly detailed semantic document representing what the matching document text should contain: {{query}}",
+  "isDefault": true,
+  "createdAt": "2026-06-12T03:30:25.307Z",
+  "createdBy": "system"
+}

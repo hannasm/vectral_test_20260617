@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "embeddingSetId": "81157e48-8597-4ce4-adc9-ace661fce638",
+  "scoringMethodId": "default-cosine-distance",
+  "scoringSystemId": "cosine-distance",
+  "params": {},
+  "computedAt": "2026-06-12T17:30:59.509Z",
+  "jobId": "25b4e35f-c137-492e-9913-d73dd4c0907f",
+  "transformationScores": [
+    {
+      "transformationId": "6fc0669d-6863-4eb9-a5fc-a907bd78482d",
+      "score": 0.7098587531434778
+    },
+    {
+      "transformationId": "1660217d-4372-4a97-ab92-438b75627af1",
+      "score": 0.7822168677073456
+    },
+    {
+      "transformationId": "10f5fa31-0769-46b9-a3d0-83f766ed5740",
+      "score": 0.6298408182769453
+    },
+    {
+      "transformationId": "726de13e-fe1a-47b3-be4a-b1f54a1ee7a1",
+      "score": 0.7417707292118254
+    },
+    {
+      "transformationId": "f3b5081f-5fb7-401d-8c01-9c9b38120d8d",
+      "score": 0.46554672749550785
+    },
+    {
+      "transformationId": "ba553f9b-b010-4647-9759-e4d5867e46f2",
+      "score": 0.46554672749550785
+    },
+    {
+      "transformationId": "5f63060a-3720-4c02-b39e-eb1c9a9c7088",
+      "score": 0.3080043909294172
+    },
+    {
+      "transformationId": "90db3420-3727-4518-a5d5-db26757d9ae7",
+      "score": 0.3080043909294172
+    },
+    {
+      "transformationId": "0340bc09-6c56-4dee-94f0-904bf9e6cbad",
+      "score": 0.5302180934479479
+    },
+    {
+      "transformationId": "2f424fba-ff10-4371-92ac-4d2ebe546b82",
+      "score": 0.5302180934479479
+    },
+    {
+      "transformationId": "afb1afa7-68e2-414a-bf20-8d49b6ac70c4",
+      "score": 0.5142881898096154
+    },
+    {
+      "transformationId": "bea7c4f6-66f1-4285-b92f-44a1d9a341ed",
+      "score": 0.5142881898096154
+    },
+    {
+      "transformationId": "b0d3ab8f-8b39-43fa-83a3-e51dcca74063",
+      "score": 0.4294764990112806
+    },
+    {
+      "transformationId": "77888819-7014-4c06-b1d9-e98412e04602",
+      "score": 0.4294764990112806
+    },
+    {
+      "transformationId": "deb0d5d2-bb35-454c-aa19-516d1a86d2f1",
+      "score": 0.4561114593499873
+    },
+    {
+      "transformationId": "5efaacac-96fc-482f-bec8-f7974399cbf3",
+      "score": 0.4561114593499873
+    },
+    {
+      "transformationId": "c32fcb01-5b66-42b7-ba05-4c530893106d",
+      "score": 0.44496707237822
+    },
+    {
+      "transformationId": "3b930ce1-d21c-464e-8060-598578f88535",
+      "score": 0.44496707237822
+    },
+    {
+      "transformationId": "6fdb12a8-f8a4-4681-b6cb-2e6938eac6f1",
+      "score": 0.5649939141054205
+    },
+    {
+      "transformationId": "805a6bb3-30ec-4985-ac86-8e183d154368",
+      "score": 0.5649939141054205
+    },
+    {
+      "transformationId": "928e77c1-e7ae-440e-b008-f85a980cfdc1",
+      "score": 0.5871258991277
+    },
+    {
+      "transformationId": "7b6cfa0f-0e7f-4340-b8a3-3af719091749",
+      "score": 0.5871258991277
+    },
+    {
+      "transformationId": "f5dc4a35-fef8-4f9f-a6c9-3ad763b22a93",
+      "score": 0.8366773152727548
+    },
+    {
+      "transformationId": "9b245150-7fd2-4c39-86ff-6fd3d655e0bb",
+      "score": 0.8366773152727548
+    },
+    {
+      "transformationId": "787a239b-6a9f-4a00-8110-85d806142ba1",
+      "score": 0.5032969249284509
+    },
+    {
+      "transformationId": "37b8b701-dc13-49f2-9371-b710aa1d320c",
+      "score": 0.5032969249284509
+    },
+    {
+      "transformationId": "3422f6b5-20b5-4b2d-86c5-7274208e3508",
+      "score": 0.5233728673102165
+    },
+    {
+      "transformationId": "feda29f3-2148-49ff-8e20-7a0aeeff7605",
+      "score": 0.5233728673102165
+    },
+    {
+      "transformationId": "d6eeb568-5f01-43d9-a748-40ec4e9e1496",
+      "score": 0.3868867647241605
+    },
+    {
+      "transformationId": "f71feb46-818c-4dad-832b-45ff555535a3",
+      "score": 0.3868867647241605
+    },
+    {
+      "transformationId": "b5aba3b9-7c7d-44a1-b84b-89a3621a98a3",
+      "score": 0.3852836490378553
+    },
+    {
+      "transformationId": "3ec7a99e-28cc-4e33-87a3-3c867ae54618",
+      "score": 0.3852836490378553
+    },
+    {
+      "transformationId": "41cefcd1-8350-40b4-ae13-bad3c2db0a20",
+      "score": 0.5029253821873356
+    },
+    {
+      "transformationId": "5feefe99-7635-4e58-aaeb-3bc156121b09",
+      "score": 0.5029253821873356
+    },
+    {
+      "transformationId": "0f745950-2e6a-4479-acf5-e46ac6a69eac",
+      "score": 0.43504741830084837
+    },
+    {
+      "transformationId": "9a2a8a28-106e-4dab-a585-7aa7dcb836b0",
+      "score": 0.43504741830084837
+    },
+    {
+      "transformationId": "8f3e6a92-9b68-470c-8158-ba27a1fb1b40",
+      "score": 0.4911867686286866
+    },
+    {
+      "transformationId": "20c84594-64d6-4554-9f4d-06da8da67452",
+      "score": 0.4911867686286866
+    },
+    {
+      "transformationId": "33ad115c-d0e6-4887-9b32-5426c935471c",
+      "score": 0.48512261057367445
+    },
+    {
+      "transformationId": "850729a8-eff8-4720-80ac-3c279d72698b",
+      "score": 0.48512261057367445
+    },
+    {
+      "transformationId": "3f3c7c27-76fa-4a1e-9a49-3edbe750feff",
+      "score": 0.5447226822327427
+    },
+    {
+      "transformationId": "ed96c1ae-278f-47ef-9540-f1a61dbb18b0",
+      "score": 0.5447226822327427
+    },
+    {
+      "transformationId": "0297616d-0b92-4a7f-8ab0-089d623ad23c",
+      "score": 0.20647632349588463
+    },
+    {
+      "transformationId": "3b59f94b-ade8-4c1c-a67e-b490b03ebef4",
+      "score": 0.20647632349588463
+    },
+    {
+      "transformationId": "ae4265cf-4a88-44f6-aa05-510f3fbaef1e",
+      "score": 0.330607094331674
+    },
+    {
+      "transformationId": "bbe4d061-357b-4ead-8eba-55fd7e7b6808",
+      "score": 0.330607094331674
+    },
+    {
+      "transformationId": "5bcf5f7c-c144-4a56-8cdb-7d8941dfc410",
+      "score": 0.5584459725914606
+    },
+    {
+      "transformationId": "02c0e60d-8ed2-4fc7-9ecc-3b1198acb54b",
+      "score": 0.5584459725914606
+    },
+    {
+      "transformationId": "fdd67340-bb2e-40a9-830f-d4e46a3bbd5a",
+      "score": 0.571208888833054
+    },
+    {
+      "transformationId": "e51f1988-bd88-48c7-bffa-5805163f6673",
+      "score": 0.571208888833054
+    },
+    {
+      "transformationId": "cb1448b9-7afe-43dc-8875-e7461c87cda0",
+      "score": 0.5248577882221414
+    },
+    {
+      "transformationId": "f1b12826-db80-49da-9e3b-09b06009e7ab",
+      "score": 0.5248577882221414
+    },
+    {
+      "transformationId": "f61376ea-b997-4898-91b5-ef78b74b068d",
+      "score": 0.2886167811913446
+    },
+    {
+      "transformationId": "8198bf8b-643f-4dc3-aea2-65521a1591c3",
+      "score": 0.2886167811913446
+    },
+    {
+      "transformationId": "004eb0fa-45e5-4fc6-8cd2-12cf9df9e474",
+      "score": 0.2573111807320898
+    },
+    {
+      "transformationId": "dd71f3a0-18be-4d28-a67d-d0c0c218807d",
+      "score": 0.2573111807320898
+    }
+  ],
+  "aggregate": {
+    "total": 27.12924448483854,
+    "mean": 0.4844507943721168
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "77a83865-f015-4cf7-a168-e13d3d8549a4",
+  "timestamp": "2026-06-12T12:35:12.277Z",
+  "embeddingSetId": "0e9e1261-aa7a-41b7-ac8d-a02b50948f7d",
+  "algorithmId": "subspace-routing",
+  "queryText": "I have seasonal allergies. I don't remember what the seasons are though. Which seasons are causing my seasonal allergies?",
+  "queryVectorNormSq": 1.0000001339660616,
+  "queryVectorDim": 3072,
+  "totalEmbeddingRecords": 58,
+  "totalInputTokens": 58,
+  "totalTransformations": 32,
+  "limit": 5,
+  "results": [
+    {
+      "tokenId": "db3a0f45-42ef-4fce-9c7b-8c82e875f0a9",
+      "score": 0.731185216732938,
+      "latencyMs": 5.614100000122562
+    },
+    {
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185",
+      "score": 0.7752112025256188,
+      "latencyMs": 5.614100000122562
+    },
+    {
+      "tokenId": "1c987982-9022-4b30-8021-1f14cf5be999",
+      "score": 0.7760634837009627,
+      "latencyMs": 5.614100000122562
+    },
+    {
+      "tokenId": "d1aaaba7-5844-4067-83f0-2920bce82624",
+      "score": 0.7839070555289028,
+      "latencyMs": 5.614100000122562
+    },
+    {
+      "tokenId": "3696d6f0-be86-4500-9953-5819add983a1",
+      "score": 0.807978123514337,
+      "latencyMs": 5.614100000122562
+    }
+  ]
+}

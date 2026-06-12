@@ -1,0 +1,40 @@
+{
+  "id": "feb9ecc6-adcc-4374-95cd-6c553397b6bd",
+  "timestamp": "2026-06-12T04:19:45.422Z",
+  "embeddingSetId": "0e9e1261-aa7a-41b7-ac8d-a02b50948f7d",
+  "algorithmId": "brute-force",
+  "queryText": "what about snowman",
+  "queryVectorNormSq": 0.9999998163397357,
+  "queryVectorDim": 3072,
+  "totalEmbeddingRecords": 58,
+  "totalInputTokens": 58,
+  "totalTransformations": 32,
+  "limit": 5,
+  "results": [
+    {
+      "tokenId": "ab3146c3-9bd3-438f-827e-90b04b15db26",
+      "score": 0.39198626233580397,
+      "latencyMs": 43.04219999999623
+    },
+    {
+      "tokenId": "a9fc374e-e038-444f-9258-ed9082aa2487",
+      "score": 0.4889729476582856,
+      "latencyMs": 43.04219999999623
+    },
+    {
+      "tokenId": "cffd57d1-fcd3-42dc-ba33-1ee56f96a185",
+      "score": 0.5802779400242406,
+      "latencyMs": 43.04219999999623
+    },
+    {
+      "tokenId": "9c2d805f-9cdf-40e0-9d35-446f1e855c0f",
+      "score": 0.6126087721549017,
+      "latencyMs": 43.04219999999623
+    },
+    {
+      "tokenId": "ff7b7c89-cc2c-46ec-a904-8f3ed021001c",
+      "score": 0.6206047728844781,
+      "latencyMs": 43.04219999999623
+    }
+  ]
+}

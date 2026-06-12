@@ -1,0 +1,22 @@
+{
+  "id": "f5dc4a35-fef8-4f9f-a6c9-3ad763b22a93",
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "name": "chunks: sports = Raining cats and dogs",
+  "code": "sports = Raining cats and dogs",
+  "lhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "4a3f9abb-8e8d-40da-a605-94ce966be76f"
+    }
+  ],
+  "rhsTerms": [
+    {
+      "sign": 1,
+      "tokenId": "77241b18-d0b8-44a1-815e-093311277657"
+    }
+  ],
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-12T12:27:18.853Z",
+  "schemaVersion": 1,
+  "ragChunkTokenId": "77241b18-d0b8-44a1-815e-093311277657"
+}

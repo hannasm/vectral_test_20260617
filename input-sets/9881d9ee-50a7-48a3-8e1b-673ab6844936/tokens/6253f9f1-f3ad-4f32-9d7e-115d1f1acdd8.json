@@ -1,0 +1,13 @@
+{
+  "id": "6253f9f1-f3ad-4f32-9d7e-115d1f1acdd8",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "== Taxonomy ==\n\nElephants belong to the family Elephantidae, the sole remaining family within the order Proboscidea.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:27:18.000Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Elephant chunk 27",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

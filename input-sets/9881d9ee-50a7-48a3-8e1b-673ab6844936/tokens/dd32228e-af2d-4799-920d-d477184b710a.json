@@ -1,0 +1,13 @@
+{
+  "id": "dd32228e-af2d-4799-920d-d477184b710a",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Gas exchange systems that offer control of CO2 levels, above and below ambient, allow the common practice of measurement of A/Ci curves, at different CO2 levels, to characterize a plant's photosynthetic response.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:33:54.916Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Photosynthesis chunk 144",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

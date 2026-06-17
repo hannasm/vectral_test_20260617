@@ -1,0 +1,13 @@
+{
+  "id": "4adc30a1-3c85-4f78-ac03-c4cef23ddd47",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The excitation sources for the weakly ionized lines include post-AGB stars, AGN, and shocks. Approximately one-third of nearby galaxies are classified as containing LINER nuclei.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:25.878Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 202",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

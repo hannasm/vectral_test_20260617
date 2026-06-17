@@ -1,0 +1,13 @@
+{
+  "id": "f67c14fd-95cf-4d2f-8f2f-2cbf1322d646",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Applying the Born rule to these amplitudes gives a probability density function for the position that the electron will be found to have when an experiment is performed to measure it.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:11:49.376Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 20",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

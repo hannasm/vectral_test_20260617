@@ -1,0 +1,13 @@
+{
+  "id": "c780e58a-1edc-49e0-93a5-98411bc7452b",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Mach–Zehnder interferometer ===\n\nThe Mach–Zehnder interferometer (MZI) illustrates the concepts of superposition and interference with linear algebra in dimension 2, rather than differential equations.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:42.224Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 141",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

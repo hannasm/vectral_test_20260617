@@ -1,0 +1,13 @@
+{
+  "id": "279125a8-9034-442b-a868-e12bb48be106",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The temperature is normally given in terms of an effective temperature, which is the temperature of an idealized black body that radiates its energy at the same luminosity per surface area as the star.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:59:07.442Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Star chunk 290",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

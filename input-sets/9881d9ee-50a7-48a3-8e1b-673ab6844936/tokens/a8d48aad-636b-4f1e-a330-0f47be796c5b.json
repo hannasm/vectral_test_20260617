@@ -1,0 +1,13 @@
+{
+  "id": "a8d48aad-636b-4f1e-a330-0f47be796c5b",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The force of gravity is weakest at the equator because of the centrifugal force caused by the Earth's rotation and because points on the equator are farthest from the center of the Earth.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:00.036Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 136",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

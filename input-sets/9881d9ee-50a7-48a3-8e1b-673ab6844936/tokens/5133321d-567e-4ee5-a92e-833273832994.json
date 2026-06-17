@@ -1,0 +1,13 @@
+{
+  "id": "5133321d-567e-4ee5-a92e-833273832994",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "In physics, gravity (from Latin  gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:07:58.980Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 1",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

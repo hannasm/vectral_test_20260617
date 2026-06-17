@@ -1,0 +1,13 @@
+{
+  "id": "865faca3-2db5-4f04-842c-580e54295478",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "More generally, the eigenvalue is degenerate and the probability is given by \n  \n    \n      \n        ⟨\n        ψ\n        ,\n        \n          P\n          \n            λ\n          \n        \n        ψ\n        ⟩\n      \n    \n    {\\displaystyle \\langle \\psi ,P_{\\lambda }\\psi \\rangle }\n  \n, where \n  \n    \n      \n        \n          P\n          \n            λ\n          \n        \n      \n    \n    {\\displaystyle P_{\\lambda }}\n  \n is the projector onto its associated eigenspace.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:18.735Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 53",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

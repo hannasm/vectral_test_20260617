@@ -1,0 +1,13 @@
+{
+  "id": "2b6396b0-95ff-48cb-9fac-7c849883b23a",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "A continent could be a single large landmass, a landmass and nearby islands either on or beyond its continental shelf, or a part of a larger landmass, as in the case of Asia and Europe within Eurasia.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:46:05.258Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Continent chunk 2",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

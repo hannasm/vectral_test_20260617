@@ -1,0 +1,13 @@
+{
+  "id": "04aea18a-180a-48fa-87bf-19fa0228cf99",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "{\\displaystyle \\psi (t)=e^{-iHt/\\hbar }\\psi (0).}\n  \n\nThe operator \n  \n    \n      \n        U\n        (\n        t\n        )\n        =\n        \n          e\n          \n            −\n            i\n            H\n            t\n            \n              /\n            \n            ℏ\n          \n        \n      \n    \n    {\\displaystyle U(t)=e^{-iHt/\\hbar }}\n  \n is known as the time-evolution operator, and has the crucial property that it is unitary.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:27.058Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 62",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

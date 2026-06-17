@@ -1,0 +1,13 @@
+{
+  "id": "62742e99-f206-4cf6-bf61-c2f4fb23459e",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "== Examples ==\n\n\n=== Free particle ===\n\nThe simplest example of a quantum system with a position degree of freedom is a free particle in a single spatial dimension.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:13.486Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 111",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

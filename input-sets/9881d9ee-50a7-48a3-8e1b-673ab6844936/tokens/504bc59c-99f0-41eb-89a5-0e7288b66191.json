@@ -1,0 +1,13 @@
+{
+  "id": "504bc59c-99f0-41eb-89a5-0e7288b66191",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Quantum systems have bound states that are quantized to discrete values of energy, momentum, angular momentum, and other quantities, in contrast to classical systems where these quantities can be measured continuously.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:11:37.080Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 6",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

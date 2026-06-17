@@ -1,0 +1,13 @@
+{
+  "id": "ddd97704-c0c8-4ae5-9afd-3d8ab110d36f",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Reptiles traditionally comprise four orders: Testudines (turtles), Crocodilia (crocodiles, alligators and gharials), Squamata (lizards and snakes) and Rhynchocephalia (tuatara), with about 12,000 extant species listed in the Reptile Database.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:34:51.014Z",
+  "schemaVersion": 1,
+  "displayName": "reptiles - Reptile chunk 2",
+  "isRagChunk": true,
+  "tags": [
+    "reptiles"
+  ]
+}

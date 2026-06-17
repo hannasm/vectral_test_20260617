@@ -1,0 +1,13 @@
+{
+  "id": "354b094d-9e18-46f5-9410-31ae8b788d61",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "{\\displaystyle \\sigma _{A}\\sigma _{B}\\geq {\\tfrac {1}{2}}\\left|{\\bigl \\langle }[A,B]{\\bigr \\rangle }\\right|.}\n  \n\nAnother consequence of the canonical commutation relation is that the position and momentum operators are Fourier transforms of each other, so that a description of an object according to its momentum is the Fourier transform of its description according to its position.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:46.667Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 83",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

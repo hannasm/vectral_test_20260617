@@ -1,0 +1,13 @@
+{
+  "id": "918f097a-9af0-402b-8104-a510ee7e1fde",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "There are multiple classification and naming schemes for AGNs, but those in the lower ranges of luminosity are called Seyfert galaxies, while those with luminosities much greater than that of the host galaxy are known as quasi-stellar objects or quasars.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:11.482Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 184",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

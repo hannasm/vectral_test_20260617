@@ -1,0 +1,13 @@
+{
+  "id": "82f58734-0882-4943-80b6-bc4876f01aee",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "== Orbits ==\n\nPlanets orbit the Sun in an ellipse as a consequence of the law of gravity. Similarly the Moon and artificial satellites orbit the Earth.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:03.664Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 140",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

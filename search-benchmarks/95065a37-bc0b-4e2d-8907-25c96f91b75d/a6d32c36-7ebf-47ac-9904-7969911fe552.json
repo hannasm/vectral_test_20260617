@@ -1,0 +1,62 @@
+{
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "embeddingSetId": "a6d32c36-7ebf-47ac-9904-7969911fe552",
+  "reports": [
+    {
+      "algorithmId": "brute-force",
+      "algorithmName": "Brute Force Search (Linear L2)",
+      "recallAt1": 0.29659863945578235,
+      "recallAt5": 0.8401360544217688,
+      "recallAt10": 0.9523809523809523,
+      "recallAtMax": 0.9523809523809523,
+      "recallAtMaxDiv2": 0.7340136054421768,
+      "recallAtDoubleMax": 0.9523809523809523,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 12.640042857142232,
+      "totalBatchRuntimeMs": 89.46700000000419,
+      "queryCount": 7
+    },
+    {
+      "algorithmId": "hnsw",
+      "algorithmName": "HNSW (Hierarchical Navigable Small World)",
+      "recallAt1": 0.29659863945578235,
+      "recallAt5": 0.8401360544217688,
+      "recallAt10": 0.9523809523809523,
+      "recallAtMax": 0.9523809523809523,
+      "recallAtMaxDiv2": 0.7340136054421768,
+      "recallAtDoubleMax": 0.9523809523809523,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 21.41127142856463,
+      "totalBatchRuntimeMs": 150.65080000000307,
+      "queryCount": 7
+    },
+    {
+      "algorithmId": "subspace-routing",
+      "algorithmName": "Direct Subspace Routing (Grassmannian Tree)",
+      "recallAt1": 0.36802721088435375,
+      "recallAt5": 0.8877551020408163,
+      "recallAt10": 1,
+      "recallAtMax": 0.9081632653061226,
+      "recallAtMaxDiv2": 0.7816326530612244,
+      "recallAtDoubleMax": 1,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 50.0236999999948,
+      "totalBatchRuntimeMs": 350.87430000002496,
+      "queryCount": 7
+    },
+    {
+      "algorithmId": "hlabf",
+      "algorithmName": "HLABF (Hierarchical Linear Algebra Bloom Filter)",
+      "recallAt1": 0.36802721088435375,
+      "recallAt5": 0.8387755102040816,
+      "recallAt10": 1,
+      "recallAtMax": 0.8877551020408163,
+      "recallAtMaxDiv2": 0.7530612244897957,
+      "recallAtDoubleMax": 1,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 50.142857142857146,
+      "totalBatchRuntimeMs": 351.25130000000354,
+      "queryCount": 7
+    }
+  ]
+}

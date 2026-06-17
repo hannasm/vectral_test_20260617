@@ -1,0 +1,62 @@
+{
+  "inputSetId": "95065a37-bc0b-4e2d-8907-25c96f91b75d",
+  "embeddingSetId": "81157e48-8597-4ce4-adc9-ace661fce638",
+  "reports": [
+    {
+      "algorithmId": "brute-force",
+      "algorithmName": "Brute Force Search (Linear L2)",
+      "recallAt1": 0.29659863945578235,
+      "recallAt5": 0.754421768707483,
+      "recallAt10": 0.9523809523809523,
+      "recallAtMax": 0.9115646258503401,
+      "recallAtMaxDiv2": 0.6768707482993197,
+      "recallAtDoubleMax": 0.9523809523809523,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 7.278671428577842,
+      "totalBatchRuntimeMs": 51.20260000001872,
+      "queryCount": 7
+    },
+    {
+      "algorithmId": "hnsw",
+      "algorithmName": "HNSW (Hierarchical Navigable Small World)",
+      "recallAt1": 0.29659863945578235,
+      "recallAt5": 0.754421768707483,
+      "recallAt10": 0.9523809523809523,
+      "recallAtMax": 0.9115646258503401,
+      "recallAtMaxDiv2": 0.6768707482993197,
+      "recallAtDoubleMax": 0.9523809523809523,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 9.866942857142671,
+      "totalBatchRuntimeMs": 69.3176000000094,
+      "queryCount": 7
+    },
+    {
+      "algorithmId": "subspace-routing",
+      "algorithmName": "Direct Subspace Routing (Grassmannian Tree)",
+      "recallAt1": 0.36802721088435375,
+      "recallAt5": 0.9591836734693878,
+      "recallAt10": 1,
+      "recallAtMax": 1,
+      "recallAtMaxDiv2": 0.8530612244897958,
+      "recallAtDoubleMax": 1,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 21.92222857143497,
+      "totalBatchRuntimeMs": 153.6520999999484,
+      "queryCount": 7
+    },
+    {
+      "algorithmId": "hlabf",
+      "algorithmName": "HLABF (Hierarchical Linear Algebra Bloom Filter)",
+      "recallAt1": 0.36802721088435375,
+      "recallAt5": 0.910204081632653,
+      "recallAt10": 1,
+      "recallAtMax": 0.9591836734693878,
+      "recallAtMaxDiv2": 0.8244897959183672,
+      "recallAtDoubleMax": 1,
+      "maxCorrectCount": 7,
+      "meanLatencyMs": 25.198985714290757,
+      "totalBatchRuntimeMs": 176.5392999999458,
+      "queryCount": 7
+    }
+  ]
+}

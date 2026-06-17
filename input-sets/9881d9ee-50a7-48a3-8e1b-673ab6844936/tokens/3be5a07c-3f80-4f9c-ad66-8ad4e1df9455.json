@@ -1,0 +1,13 @@
+{
+  "id": "3be5a07c-3f80-4f9c-ad66-8ad4e1df9455",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Newtonian action-at-a-distance ===\nNewton's inverse square law models gravity as a force F between two objects proportional to their mass, m:\n\n  \n    \n      \n        \n          F\n          \n            12\n          \n        \n        =\n        G\n        \n          \n            \n              \n                m\n                \n                  1\n                \n              \n              \n                m\n                \n                  2\n                \n              \n            \n            \n              \n                \n                  r\n                  \n                    12\n                  \n                \n              \n              \n                2\n              \n            \n          \n        \n      \n    \n    {\\displaystyle F_{12}=G{\\frac {m_{1}m_{2}}{{r_{12}}^{2}}}}\n  \n\nThis gravitational force causes the objects to accelerate towards each other unless balanced by other forces.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:40.941Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 181",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

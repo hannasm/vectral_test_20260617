@@ -1,0 +1,13 @@
+{
+  "id": "302dd15e-10f2-454b-99d6-a876c0def593",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The use of Petrosian magnitudes also have the disadvantage of missing most of the light outside the Petrosian aperture, which is defined relative to the galaxy's overall brightness profile, especially for elliptical galaxies, with higher signal-to-noise ratios on higher distances and redshifts.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:50.643Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 233",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

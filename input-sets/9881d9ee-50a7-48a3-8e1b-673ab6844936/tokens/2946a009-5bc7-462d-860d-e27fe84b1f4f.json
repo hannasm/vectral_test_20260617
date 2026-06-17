@@ -1,0 +1,13 @@
+{
+  "id": "2946a009-5bc7-462d-860d-e27fe84b1f4f",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "For example, the cities San Francisco (37.8 N) and New York (40.7 N) have different climates because San Francisco has more influence from the ocean.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:54:52.172Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 246",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

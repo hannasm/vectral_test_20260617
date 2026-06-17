@@ -1,0 +1,13 @@
+{
+  "id": "e4cabdd1-e534-4e91-8048-05c11868fe90",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The problems in this field start with a \"mathematical model of a physical situation\" (system) and a \"mathematical description of a physical law\" that will be applied to that system.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:07:41.119Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Physics chunk 180",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

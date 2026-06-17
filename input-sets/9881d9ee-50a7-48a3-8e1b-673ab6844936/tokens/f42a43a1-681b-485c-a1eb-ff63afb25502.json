@@ -1,0 +1,13 @@
+{
+  "id": "f42a43a1-681b-485c-a1eb-ff63afb25502",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The coefficients of the superposition are \n  \n    \n      \n        \n          \n            \n              ψ\n              ^\n            \n          \n        \n        (\n        k\n        ,\n        0\n        )\n      \n    \n    {\\displaystyle {\\hat {\\psi }}(k,0)}\n  \n, which is the Fourier transform of the initial quantum state \n  \n    \n      \n        ψ\n        (\n        x\n        ,\n        0\n        )\n      \n    \n    {\\displaystyle \\psi (x,0)}\n  \n.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:16.299Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 114",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

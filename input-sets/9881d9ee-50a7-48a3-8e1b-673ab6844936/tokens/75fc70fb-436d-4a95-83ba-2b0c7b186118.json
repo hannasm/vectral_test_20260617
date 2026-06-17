@@ -1,0 +1,13 @@
+{
+  "id": "75fc70fb-436d-4a95-83ba-2b0c7b186118",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Symmetries and conservation laws ===\n\nThe Hamiltonian \n  \n    \n      \n        H\n      \n    \n    {\\displaystyle H}\n  \n is known as the generator of time evolution, since it defines a unitary time-evolution operator \n  \n    \n      \n        U\n        (\n        t\n        )\n        =\n        \n          e\n          \n            −\n            i\n            H\n            t\n            \n              /\n            \n            ℏ\n          \n        \n      \n    \n    {\\displaystyle U(t)=e^{-iHt/\\hbar }}\n  \n for each value of \n  \n    \n      \n        t\n      \n    \n    {\\displaystyle t}\n  \n.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:07.697Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 105",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

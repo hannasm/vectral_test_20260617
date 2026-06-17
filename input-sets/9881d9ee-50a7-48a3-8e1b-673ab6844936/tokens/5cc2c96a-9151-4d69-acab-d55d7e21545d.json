@@ -1,0 +1,13 @@
+{
+  "id": "5cc2c96a-9151-4d69-acab-d55d7e21545d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Dogs perform many roles for humans, such as hunting, herding, pulling loads, protection, companionship, therapy, aiding disabled people, and assisting police and the military.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:25:56.702Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Dog chunk 8",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

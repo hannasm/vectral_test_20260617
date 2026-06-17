@@ -1,0 +1,13 @@
+{
+  "id": "5138ab8f-3655-4998-89c8-d34fe5ec2687",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Some artists well known for figure painting are Peter Paul Rubens, Edgar Degas, and Édouard Manet.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T09:11:18.764Z",
+  "schemaVersion": 1,
+  "displayName": "arts - Painting chunk 239",
+  "isRagChunk": true,
+  "tags": [
+    "arts"
+  ]
+}

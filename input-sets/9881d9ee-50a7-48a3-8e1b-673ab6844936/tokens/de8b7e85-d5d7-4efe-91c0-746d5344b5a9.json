@@ -1,0 +1,13 @@
+{
+  "id": "de8b7e85-d5d7-4efe-91c0-746d5344b5a9",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Geological continents ===\n\nGeologists use four key attributes to define a continent:\n\nElevation – The landmass, whether dry or submerged beneath the ocean, should be elevated above the surrounding ocean crust.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:47:40.694Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Continent chunk 80",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

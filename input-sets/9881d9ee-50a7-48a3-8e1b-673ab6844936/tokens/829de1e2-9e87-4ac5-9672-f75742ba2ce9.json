@@ -1,0 +1,13 @@
+{
+  "id": "829de1e2-9e87-4ac5-9672-f75742ba2ce9",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "{\\displaystyle -{\\frac {\\hbar ^{2}}{2m}}{\\frac {d^{2}\\psi }{dx^{2}}}=E\\psi .}\n  \n\nWith the differential operator defined by\n\n  \n    \n      \n        \n          \n            \n              \n                p\n                ^\n              \n            \n          \n          \n            x\n          \n        \n        =\n        −\n        i\n        ℏ\n        \n          \n            d\n            \n              d\n              x\n            \n          \n        \n      \n    \n    {\\displaystyle {\\hat {p}}_{x}=-i\\hbar {\\frac {d}{dx}}}\n  \nthe previous equation is evocative of the classic kinetic energy analogue,\n\n  \n    \n      \n        \n          \n            1\n            \n              2\n              m\n            \n          \n        \n        \n          \n            \n              \n                p\n                ^\n              \n            \n          \n          \n            x\n          \n          \n            2\n          \n        \n        =\n        E\n        ,\n      \n    \n    {\\displaystyle {\\frac {1}{2m}}{\\hat {p}}_{x}^{2}=E,}\n  \n\nwith state \n  \n    \n      \n        ψ\n      \n    \n    {\\displaystyle \\psi }\n  \n in this case having energy \n  \n    \n      \n        E\n      \n    \n    {\\displaystyle E}\n  \n coincident with the kinetic energy of the particle.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:25.912Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 124",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

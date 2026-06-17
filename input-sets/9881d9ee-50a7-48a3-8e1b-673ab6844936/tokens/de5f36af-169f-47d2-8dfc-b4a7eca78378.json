@@ -1,0 +1,13 @@
+{
+  "id": "de5f36af-169f-47d2-8dfc-b4a7eca78378",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "{\\displaystyle \\psi (x)=C\\sin(kx)+D\\cos(kx).\\!}\n  \n\nThe infinite potential walls of the box determine the values of \n  \n    \n      \n        C\n        ,\n        D\n        ,\n      \n    \n    {\\displaystyle C,D,}\n  \n and \n  \n    \n      \n        k\n      \n    \n    {\\displaystyle k}\n  \n at \n  \n    \n      \n        x\n        =\n        0\n      \n    \n    {\\displaystyle x=0}\n  \n and \n  \n    \n      \n        x\n        =\n        L\n      \n    \n    {\\displaystyle x=L}\n  \n where \n  \n    \n      \n        ψ\n      \n    \n    {\\displaystyle \\psi }\n  \n must be zero.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:27.815Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 126",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

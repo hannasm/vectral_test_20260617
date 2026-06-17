@@ -1,0 +1,13 @@
+{
+  "id": "bf76bd48-6c0f-4928-a52b-da74b7201950",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Tests of general relativity ===\n\nTesting the predictions of general relativity has historically been difficult, because they are almost identical to the predictions of Newtonian gravity for small energies and masses.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:11:16.005Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 220",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

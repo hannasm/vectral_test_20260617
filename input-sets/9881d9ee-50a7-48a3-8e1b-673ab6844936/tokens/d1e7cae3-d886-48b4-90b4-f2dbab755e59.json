@@ -1,0 +1,13 @@
+{
+  "id": "d1e7cae3-d886-48b4-90b4-f2dbab755e59",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Progress in physics frequently comes about when experimental results defy explanation by existing theories, prompting intense focus on applicable modeling, and when new theories generate experimentally testable predictions, which inspire the development of new experiments (and often related equipment).",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:06:24.430Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Physics chunk 90",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

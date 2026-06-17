@@ -1,0 +1,13 @@
+{
+  "id": "db6ca0a8-6af7-454a-a9cc-3ad926dc4fc0",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "== Food spoilage ==\nYeasts are able to grow in foods with a low pH (5.0 or lower) and in the presence of sugars, organic acids, and other easily metabolized carbon sources.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:52:47.509Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 227",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

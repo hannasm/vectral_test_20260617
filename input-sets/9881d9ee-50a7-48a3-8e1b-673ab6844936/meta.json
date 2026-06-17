@@ -1,10 +1,10 @@
 {
   "id": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
   "name": "Wikipedia Baseline",
-  "status": "mutable",
+  "status": "completed",
   "forkedFromId": null,
   "createdAt": "2026-06-17T07:24:40.623Z",
-  "completedAt": null,
-  "updatedAt": "2026-06-17T09:23:05.614Z",
+  "completedAt": "2026-06-17T16:37:51.134Z",
+  "updatedAt": "2026-06-17T16:37:51.135Z",
   "schemaVersion": 1
 }

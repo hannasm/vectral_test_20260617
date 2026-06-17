@@ -1,0 +1,13 @@
+{
+  "id": "1dc48da0-d3dc-4937-abb2-d2edccce119f",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Reptiles, as commonly defined, are tetrapod vertebrate animals with an ectothermic metabolism and amniotic development.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:34:50.588Z",
+  "schemaVersion": 1,
+  "displayName": "reptiles - Reptile chunk 1",
+  "isRagChunk": true,
+  "tags": [
+    "reptiles"
+  ]
+}

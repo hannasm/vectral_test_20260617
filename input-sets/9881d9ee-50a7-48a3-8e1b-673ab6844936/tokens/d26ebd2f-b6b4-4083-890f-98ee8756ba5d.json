@@ -1,0 +1,13 @@
+{
+  "id": "d26ebd2f-b6b4-4083-890f-98ee8756ba5d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "It is not possible to present these concepts in more than a superficial way without introducing the mathematics involved; understanding quantum mechanics requires not only manipulating complex numbers, but also linear algebra, differential equations, group theory, and other more advanced subjects.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:09.674Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 43",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

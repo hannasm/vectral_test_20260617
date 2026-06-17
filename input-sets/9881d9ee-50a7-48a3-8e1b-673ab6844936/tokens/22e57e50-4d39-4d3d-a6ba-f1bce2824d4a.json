@@ -1,0 +1,13 @@
+{
+  "id": "22e57e50-4d39-4d3d-a6ba-f1bce2824d4a",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "This point is roughly 2,688 km (1,670 mi) from the nearest land.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:51:01.120Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 67",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

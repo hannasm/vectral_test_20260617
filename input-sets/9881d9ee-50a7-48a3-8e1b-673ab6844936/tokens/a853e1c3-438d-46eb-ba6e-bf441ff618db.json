@@ -1,0 +1,13 @@
+{
+  "id": "a853e1c3-438d-46eb-ba6e-bf441ff618db",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Board on Geographic Names since 1999, and by the International Hydrographic Organization since 2000.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:51:07.420Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 72",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "299d5eca-7ffd-4f38-97c4-d385ae1bbcf7",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "New York, on the east coast of North America gets winds from the west over land, so New York has colder winters and hotter, earlier summers than San Francisco.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:54:54.703Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 248",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

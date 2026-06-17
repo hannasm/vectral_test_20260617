@@ -1,0 +1,13 @@
+{
+  "id": "f93db9f0-2688-4c7e-974b-4717c4e4f57f",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Temperature ===\nThe surface temperature of a main-sequence star is determined by the rate of energy production of its core and by its radius, and is often estimated from the star's color index.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:59:06.623Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Star chunk 289",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

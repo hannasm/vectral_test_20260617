@@ -1,0 +1,13 @@
+{
+  "id": "e0d5a3ff-9a6e-49f7-9d1a-f3666d022cf6",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "At a certain ocean depth, the current changes direction and is seen inverted in the opposite direction with current speed becoming null: known as the Ekman spiral.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:54:26.035Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 226",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

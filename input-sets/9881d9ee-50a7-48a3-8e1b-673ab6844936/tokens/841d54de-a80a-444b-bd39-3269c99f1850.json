@@ -1,0 +1,13 @@
+{
+  "id": "841d54de-a80a-444b-bd39-3269c99f1850",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Classical mechanics approximates nature as continuous, while quantum theory is concerned with the discrete nature of many phenomena at the atomic and subatomic level and with the complementary aspects of particles and waves in the description of such phenomena.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:06:16.763Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Physics chunk 81",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

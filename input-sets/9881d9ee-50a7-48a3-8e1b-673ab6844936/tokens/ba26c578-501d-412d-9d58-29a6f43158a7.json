@@ -1,0 +1,13 @@
+{
+  "id": "ba26c578-501d-412d-9d58-29a6f43158a7",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "All mammalian brains possess a neocortex, a brain region unique to mammals. Placental brains have a corpus callosum, unlike monotremes and marsupials.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:24:56.759Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Mammal chunk 130",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

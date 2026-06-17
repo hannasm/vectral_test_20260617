@@ -1,0 +1,13 @@
+{
+  "id": "ac76619f-aaae-4f09-b886-b19891d15307",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Because the animal is in motion, there is some airflow relative to its body which, combined with the velocity of the wings, generates a faster airflow moving over the wing.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:25:20.726Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Mammal chunk 280",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

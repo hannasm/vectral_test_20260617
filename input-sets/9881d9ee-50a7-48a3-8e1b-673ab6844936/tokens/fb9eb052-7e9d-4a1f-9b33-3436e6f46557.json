@@ -1,0 +1,13 @@
+{
+  "id": "fb9eb052-7e9d-4a1f-9b33-3436e6f46557",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "==== Grouped by light penetration ====\n\nThe ocean zones can be grouped by light penetration into (from top to bottom): the photic zone, the mesopelagic zone and the aphotic deep ocean zone:\n\nThe photic zone is defined to be \"the depth at which light intensity is only 1% of the surface value\".",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:53:04.004Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 164",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

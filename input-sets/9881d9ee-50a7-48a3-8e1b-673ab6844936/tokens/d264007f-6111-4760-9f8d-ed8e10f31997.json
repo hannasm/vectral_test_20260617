@@ -1,0 +1,13 @@
+{
+  "id": "d264007f-6111-4760-9f8d-ed8e10f31997",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Gravity has an infinite range, although its effects become weaker as objects get farther away.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:08:01.611Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 4",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

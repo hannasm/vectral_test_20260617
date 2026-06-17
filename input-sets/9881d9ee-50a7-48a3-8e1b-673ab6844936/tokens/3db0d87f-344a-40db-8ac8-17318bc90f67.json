@@ -1,0 +1,13 @@
+{
+  "id": "3db0d87f-344a-40db-8ac8-17318bc90f67",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The force vector at each point can be computed as the direction of the highest rate of change in the gravitational potential, a single number at each point in space.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:49.081Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 190",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

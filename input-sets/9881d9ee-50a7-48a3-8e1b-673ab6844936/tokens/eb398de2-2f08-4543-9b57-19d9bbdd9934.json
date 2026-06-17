@@ -1,0 +1,13 @@
+{
+  "id": "eb398de2-2f08-4543-9b57-19d9bbdd9934",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Gravitational radiation ===\n\nGeneral relativity predicts that energy can be transported out of a system through gravitational radiation also known as gravitational waves.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:17.323Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 155",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

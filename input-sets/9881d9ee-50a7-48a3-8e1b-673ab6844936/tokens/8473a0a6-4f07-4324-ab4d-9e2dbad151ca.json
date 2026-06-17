@@ -1,0 +1,13 @@
+{
+  "id": "8473a0a6-4f07-4324-ab4d-9e2dbad151ca",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "When an observable is measured, the result will be one of its eigenvalues with probability given by the Born rule: in the simplest case the eigenvalue \n  \n    \n      \n        λ\n      \n    \n    {\\displaystyle \\lambda }\n  \n is non-degenerate and the probability is given by \n  \n    \n      \n        \n          |\n        \n        ⟨\n        \n          \n            \n              λ\n              →\n            \n          \n        \n        ,\n        ψ\n        ⟩\n        \n          \n            |\n          \n          \n            2\n          \n        \n      \n    \n    {\\displaystyle |\\langle {\\vec {\\lambda }},\\psi \\rangle |^{2}}\n  \n, where \n  \n    \n      \n        \n          \n            \n              λ\n              →\n            \n          \n        \n      \n    \n    {\\displaystyle {\\vec {\\lambda }}}\n  \n is its associated unit-length eigenvector.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:17.784Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 52",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "3b9b836f-bcc5-41b8-96a7-cdcce9f0acf3",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Since X-rays are absorbed by the Earth's atmosphere, observations must be performed at high altitude, such as from balloons, rockets, or specialized satellites.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:54:24.491Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Astronomy chunk 104",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

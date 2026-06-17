@@ -1,0 +1,13 @@
+{
+  "id": "969cf86e-2668-4308-813d-76b115e376e6",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Several projects are currently attempting to collect records on all plant taxa in online databases, e.g. the World Flora Online.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:29:30.844Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Plant chunk 20",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

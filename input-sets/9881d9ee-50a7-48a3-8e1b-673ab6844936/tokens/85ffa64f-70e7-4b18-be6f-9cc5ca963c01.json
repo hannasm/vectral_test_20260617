@@ -1,0 +1,13 @@
+{
+  "id": "85ffa64f-70e7-4b18-be6f-9cc5ca963c01",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "==== Grouped by distance from land ====\nThe pelagic zone can be further subdivided into two sub regions based on distance from land: the neritic zone and the oceanic zone.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:53:41.091Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 192",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "1b1f74ab-a541-48e4-9c33-534512d88401",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Each state has an associated energy property called the Lagrangian; the physically allowed changes to the state of the system minimize the value of this property.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:56.361Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 198",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

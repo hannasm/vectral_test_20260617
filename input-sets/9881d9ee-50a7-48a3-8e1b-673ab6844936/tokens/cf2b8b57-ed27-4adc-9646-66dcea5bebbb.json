@@ -1,0 +1,13 @@
+{
+  "id": "cf2b8b57-ed27-4adc-9646-66dcea5bebbb",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Since light speed was fixed, it was assumed to travel in a fixed, absolute medium.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:09:28.120Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 101",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

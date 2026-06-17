@@ -1,0 +1,13 @@
+{
+  "id": "639ceba6-41ed-43c1-bfc5-13cef58fdb00",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Gravitational-wave astronomy employs gravitational-wave detectors to collect observational data about distant massive objects. A few observatories have been constructed, such as the Laser Interferometer Gravitational Observatory LIGO.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:54:33.736Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Astronomy chunk 116",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

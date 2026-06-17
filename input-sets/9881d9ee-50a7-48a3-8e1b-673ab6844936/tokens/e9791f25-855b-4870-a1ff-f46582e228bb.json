@@ -1,0 +1,13 @@
+{
+  "id": "e9791f25-855b-4870-a1ff-f46582e228bb",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "How do plants make food?",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:34:49.756Z",
+  "schemaVersion": 1,
+  "displayName": "Query - plants (How do plants make food?)",
+  "isRagQuery": true,
+  "tags": [
+    "plants"
+  ]
+}

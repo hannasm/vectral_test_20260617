@@ -1,0 +1,13 @@
+{
+  "id": "b7c0e06c-f748-4a5e-b5fd-4bf37aa2ff52",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "{\\displaystyle H={\\frac {1}{2m}}P^{2}=-{\\frac {\\hbar ^{2}}{2m}}{\\frac {d^{2}}{dx^{2}}}.}\n  \n\nThe general solution of the Schrödinger equation is given by\n\n  \n    \n      \n        ψ\n        (\n        x\n        ,\n        t\n        )\n        =\n        \n          \n            1\n            \n              2\n              π\n            \n          \n        \n        \n          ∫\n          \n            −\n            ∞\n          \n          \n            ∞\n          \n        \n        \n          \n            \n              ψ\n              ^\n            \n          \n        \n        (\n        k\n        ,\n        0\n        )\n        \n          e\n          \n            i\n            (\n            k\n            x\n            −\n            \n              \n                \n                  ℏ\n                  \n                    k\n                    \n                      2\n                    \n                  \n                \n                \n                  2\n                  m\n                \n              \n            \n            t\n            )\n          \n        \n        \n          d\n        \n        k\n        ,\n      \n    \n    {\\displaystyle \\psi (x,t)={\\frac {1}{\\sqrt {2\\pi }}}\\int _{-\\infty }^{\\infty }{\\hat {\\psi }}(k,0)e^{i(kx-{\\frac {\\hbar k^{2}}{2m}}t)}\\mathrm {d} k,}\n  \n\nwhich is a superposition of all possible plane waves \n  \n    \n      \n        \n          e\n          \n            i\n            (\n            k\n            x\n            −\n            \n              \n                \n                  ℏ\n                  \n                    k\n                    \n                      2\n                    \n                  \n                \n                \n                  2\n                  m\n                \n              \n            \n            t\n            )\n          \n        \n      \n    \n    {\\displaystyle e^{i(kx-{\\frac {\\hbar k^{2}}{2m}}t)}}\n  \n, which are eigenstates of the momentum operator with momentum \n  \n    \n      \n        p\n        =\n        ℏ\n        k\n      \n    \n    {\\displaystyle p=\\hbar k}\n  \n.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:15.377Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 113",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

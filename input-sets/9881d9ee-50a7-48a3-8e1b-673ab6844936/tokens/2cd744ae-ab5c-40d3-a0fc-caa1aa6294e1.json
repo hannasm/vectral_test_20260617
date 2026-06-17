@@ -1,0 +1,13 @@
+{
+  "id": "2cd744ae-ab5c-40d3-a0fc-caa1aa6294e1",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "In the open ocean tidal ranges are less than 1 meter, but in coastal areas these tidal ranges increase to more than 10 meters in some areas.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:52:46.588Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 151",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

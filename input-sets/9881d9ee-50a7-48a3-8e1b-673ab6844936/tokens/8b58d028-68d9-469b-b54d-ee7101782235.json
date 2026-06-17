@@ -1,0 +1,13 @@
+{
+  "id": "8b58d028-68d9-469b-b54d-ee7101782235",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Geographers increasingly use remotely sensed data to obtain information about the Earth's land surface, ocean, and atmosphere, because it: (a) supplies objective information at a variety of spatial scales (local to global), (b) provides a synoptic view of the area of interest, (c) allows access to distant and inaccessible sites, (d) provides spectral information outside the visible portion of the electromagnetic spectrum, and (e) facilitates studies of how features/areas change over time.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:44:14.194Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Geography chunk 115",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

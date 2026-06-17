@@ -1,0 +1,13 @@
+{
+  "id": "e8a088d8-9233-41af-9332-9aa2f8fcd506",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Deep ocean water has a temperature between −2 °C (28 °F) and 5 °C (41 °F) in all parts of the globe.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:53:52.996Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 201",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

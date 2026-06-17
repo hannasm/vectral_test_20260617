@@ -1,0 +1,13 @@
+{
+  "id": "bffc9974-62c6-4fc6-ab0a-e3cbad22dbc7",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Allometric analysis indicates that mammalian brain size scales at approximately the 2⁄3 or 3⁄4 exponent of the body mass.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:25:36.056Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Mammal chunk 365",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c1755ce3-6f90-46cd-adc8-699a5fadedc5",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "This is why in quantum equations in position space, the momentum \n  \n    \n      \n        \n          p\n          \n            i\n          \n        \n      \n    \n    {\\displaystyle p_{i}}\n  \n is replaced by \n  \n    \n      \n        −\n        i\n        ℏ\n        \n          \n            ∂\n            \n              ∂\n              x\n            \n          \n        \n      \n    \n    {\\displaystyle -i\\hbar {\\frac {\\partial }{\\partial x}}}\n  \n, and in particular in the non-relativistic Schrödinger equation in position space the momentum-squared term is replaced with a Laplacian times \n  \n    \n      \n        −\n        \n          ℏ\n          \n            2\n          \n        \n      \n    \n    {\\displaystyle -\\hbar ^{2}}\n  \n.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:48.593Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 85",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "c03a6653-92cd-4c4b-aa09-78fbb915c8a5",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "cerevisiae is easy to genetically engineer; its physiology, metabolism and genetics are well known, and it is amenable for use in harsh industrial conditions.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:52:33.247Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 208",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

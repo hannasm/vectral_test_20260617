@@ -1,0 +1,13 @@
+{
+  "id": "1d1f74aa-5695-4ac6-8208-639ae0d0389c",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Gravitational lensing ===\n\nGravity acts on light and matter equally, meaning that a sufficiently massive object could warp light around it and create a gravitational lens.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:27.320Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 166",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

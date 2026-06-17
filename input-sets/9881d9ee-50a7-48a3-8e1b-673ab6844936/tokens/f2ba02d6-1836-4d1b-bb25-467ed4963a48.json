@@ -1,0 +1,13 @@
+{
+  "id": "f2ba02d6-1836-4d1b-bb25-467ed4963a48",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Interaction with the coast ===\n\nThe zone where land meets sea is known as the coast, and the part between the lowest spring tides and the upper limit reached by splashing waves is the shore.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:51:24.894Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 86",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

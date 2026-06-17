@@ -1,0 +1,13 @@
+{
+  "id": "7ef6e7f8-aab3-4c45-8cef-46793ab2a5a5",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The general equation for photosynthesis as first proposed by Cornelis van Niel is:\n\nCO2carbondioxide + 2H2Aelectron donor + photonslight energy → [CH2O]carbohydrate + 2Aoxidizedelectrondonor + H2Owater\nSince water is used as the electron donor in oxygenic photosynthesis, the equation for this process is:\n\nCO2carbondioxide + 2H2Owater + photonslight energy → [CH2O]carbohydrate + O2oxygen + H2Owater\nThis equation emphasizes that water is both a reactant in the light-dependent reaction and a product of the light-independent reaction, but canceling n water molecules from each side gives the net equation:\n\nCO2carbondioxide + H2O water  + photonslight energy → [CH2O]carbohydrate + O2 oxygen \nOther processes substitute other compounds (such as arsenite) for water in the electron-supply role; for example some microbes use sunlight to oxidize arsenite to arsenate: The equation for this reaction is:\n\nCO2carbondioxide + (AsO3−3)arsenite + photonslight energy → (AsO3−4)arsenate + COcarbonmonoxide(used to build other compounds in subsequent reactions)\nPhotosynthesis occurs in two stages.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:33:10.254Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Photosynthesis chunk 34",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

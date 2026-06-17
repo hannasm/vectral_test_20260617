@@ -1,0 +1,13 @@
+{
+  "id": "c7c275d9-3a42-4254-b88e-97941d3441a2",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Physical quantities of interest – position, momentum, energy, spin – are represented by observables, which are Hermitian (more precisely, self-adjoint) linear operators acting on the Hilbert space.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:15.040Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 49",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

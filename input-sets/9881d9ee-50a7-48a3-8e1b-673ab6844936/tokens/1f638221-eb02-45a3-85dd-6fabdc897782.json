@@ -1,0 +1,13 @@
+{
+  "id": "1f638221-eb02-45a3-85dd-6fabdc897782",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "This is due to differences in the local water balance (precipitation vs. evaporation) and the \"sea to air\" temperature gradients.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:53:59.544Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 206",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

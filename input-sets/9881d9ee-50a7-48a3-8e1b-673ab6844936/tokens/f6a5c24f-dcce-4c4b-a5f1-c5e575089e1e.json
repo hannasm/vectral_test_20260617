@@ -1,0 +1,13 @@
+{
+  "id": "f6a5c24f-dcce-4c4b-a5f1-c5e575089e1e",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "In some usages, the definition of a tree may be narrower, e.g., including only woody plants with secondary growth, only plants that are usable as lumber, or only plants above a specified height.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:30:30.000Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Tree chunk 2",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

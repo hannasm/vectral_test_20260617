@@ -1,0 +1,13 @@
+{
+  "id": "64ea64c3-f845-4923-8018-f9ae9f2fad8d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Both beam splitters are modelled as the unitary matrix \n  \n    \n      \n        B\n        =\n        \n          \n            1\n            \n              2\n            \n          \n        \n        \n          \n            (\n            \n              \n                \n                  1\n                \n                \n                  i\n                \n              \n              \n                \n                  i\n                \n                \n                  1\n                \n              \n            \n            )\n          \n        \n      \n    \n    {\\displaystyle B={\\frac {1}{\\sqrt {2}}}{\\begin{pmatrix}1&i\\\\i&1\\end{pmatrix}}}\n  \n, which means that when a photon meets the beam splitter it will either stay on the same path with a probability amplitude of \n  \n    \n      \n        1\n        \n          /\n        \n        \n          \n            2\n          \n        \n      \n    \n    {\\displaystyle 1/{\\sqrt {2}}}\n  \n, or be reflected to the other path with a probability amplitude of \n  \n    \n      \n        i\n        \n          /\n        \n        \n          \n            2\n          \n        \n      \n    \n    {\\displaystyle i/{\\sqrt {2}}}\n  \n.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:46.956Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 146",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

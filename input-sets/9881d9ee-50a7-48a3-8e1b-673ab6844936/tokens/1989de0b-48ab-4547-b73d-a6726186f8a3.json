@@ -1,0 +1,13 @@
+{
+  "id": "1989de0b-48ab-4547-b73d-a6726186f8a3",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Astronomers work with numbers from certain catalogues, such as the Messier catalogue, the NGC (New General Catalogue), the IC (Index Catalogue), the CGCG (Catalogue of Galaxies and of Clusters of Galaxies), the MCG (Morphological Catalogue of Galaxies), the UGC (Uppsala General Catalogue of Galaxies), and the PGC (Catalogue of Principal Galaxies, also known as LEDA).",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:01:02.609Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 25",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

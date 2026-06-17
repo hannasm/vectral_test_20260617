@@ -1,0 +1,13 @@
+{
+  "id": "df035759-81b2-4660-abe6-7a1ed952a264",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Elephants are the largest living land animals. Three living species are currently recognised: the African bush elephant (Loxodonta africana), the African forest elephant (L.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:27:10.749Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Elephant chunk 1",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

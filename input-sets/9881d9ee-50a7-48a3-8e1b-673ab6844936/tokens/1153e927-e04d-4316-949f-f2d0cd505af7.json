@@ -1,0 +1,13 @@
+{
+  "id": "1153e927-e04d-4316-949f-f2d0cd505af7",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Quantum entanglement enables quantum computing and is part of quantum communication protocols, such as quantum key distribution and superdense coding.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:04.351Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 37",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "22e12833-4cf0-4897-83b5-746e0d4d513f",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Gathering the overall luminous flux of the galaxy has been employed by at least four methods: the first being a circular aperture extending 7 arcseconds from the center, an isophote at 20 mag/arcsec2, a \"total\" aperture defined by the radial light distribution that covers the supposed extent of the galaxy, and the Kron aperture (defined as 2.5 times the first-moment radius, an integration of the flux of the \"total\" aperture).",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:55.500Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 239",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

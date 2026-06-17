@@ -1,0 +1,13 @@
+{
+  "id": "60f5568b-4c74-40e9-8284-ab25572bff41",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Defining the uncertainty for an observable by a standard deviation, we have\n\n  \n    \n      \n        \n          σ\n          \n            X\n          \n        \n        =\n        \n          \n            \n              \n                \n                  ⟨\n                  \n                    X\n                    \n                      2\n                    \n                  \n                  ⟩\n                \n                −\n                \n                  \n                    ⟨\n                    X\n                    ⟩\n                  \n                  \n                    2\n                  \n                \n              \n            \n          \n        \n        ,\n      \n    \n    {\\displaystyle \\sigma _{X}={\\textstyle {\\sqrt {\\left\\langle X^{2}\\right\\rangle -\\left\\langle X\\right\\rangle ^{2}}}},}\n  \n\nand likewise for the momentum:\n\n  \n    \n      \n        \n          σ\n          \n            P\n          \n        \n        =\n        \n          \n            \n              ⟨\n              \n                P\n                \n                  2\n                \n              \n              ⟩\n            \n            −\n            \n              \n                ⟨\n                P\n                ⟩\n              \n              \n                2\n              \n            \n          \n        \n        .",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:41.909Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 78",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

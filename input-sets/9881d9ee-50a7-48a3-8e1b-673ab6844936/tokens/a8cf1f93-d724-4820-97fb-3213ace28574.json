@@ -1,0 +1,13 @@
+{
+  "id": "a8cf1f93-d724-4820-97fb-3213ace28574",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "A quantum state can be an eigenvector of an observable, in which case it is called an eigenstate, and the associated eigenvalue corresponds to the value of the observable in that eigenstate.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:15.901Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 50",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

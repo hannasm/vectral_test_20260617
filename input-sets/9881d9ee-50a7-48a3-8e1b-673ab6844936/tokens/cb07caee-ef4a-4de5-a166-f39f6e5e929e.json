@@ -1,0 +1,13 @@
+{
+  "id": "cb07caee-ef4a-4de5-a166-f39f6e5e929e",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "While standard gas exchange photosynthesis systems can measure Ci, or substomatal CO2 levels, the addition of integrated chlorophyll fluorescence measurements allows a more precise measurement of CC, the estimation of CO2 concentration at the site of carboxylation in the chloroplast, to replace Ci.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:33:55.707Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Photosynthesis chunk 146",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

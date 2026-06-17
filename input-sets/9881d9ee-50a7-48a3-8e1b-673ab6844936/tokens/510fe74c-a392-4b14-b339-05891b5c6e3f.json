@@ -1,0 +1,13 @@
+{
+  "id": "510fe74c-a392-4b14-b339-05891b5c6e3f",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The second yeast species to have its genome sequenced was Schizosaccharomyces pombe, which was completed in 2002.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:52:30.305Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 204",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

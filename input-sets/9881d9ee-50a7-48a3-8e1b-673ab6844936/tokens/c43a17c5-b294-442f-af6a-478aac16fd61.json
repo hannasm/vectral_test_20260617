@@ -1,0 +1,13 @@
+{
+  "id": "c43a17c5-b294-442f-af6a-478aac16fd61",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Classical mechanics is concerned with bodies acted on by forces and bodies in motion and may be divided into statics (study of the forces on a body or bodies not subject to an acceleration), kinematics (study of motion without regard to its causes), and dynamics (study of motion and the forces that affect it); mechanics may also be divided into solid mechanics and fluid mechanics (known together as continuum mechanics), the latter include such branches as hydrostatics, hydrodynamics and pneumatics.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:06:04.747Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Physics chunk 67",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

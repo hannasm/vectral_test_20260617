@@ -1,0 +1,13 @@
+{
+  "id": "f7930c58-5be0-40fb-a50e-8d2b0aae79ab",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Temperature ===\n\nOcean temperatures depends on the amount of solar radiation falling on its surface.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:53:47.790Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 197",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

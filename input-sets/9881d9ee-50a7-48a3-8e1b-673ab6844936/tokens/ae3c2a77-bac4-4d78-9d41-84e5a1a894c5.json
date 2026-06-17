@@ -1,0 +1,13 @@
+{
+  "id": "ae3c2a77-bac4-4d78-9d41-84e5a1a894c5",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Dekkera/Brettanomyces is a genus of yeast known for its important role in the production of 'lambic' and specialty sour ales, along with the secondary conditioning of a particular Belgian Trappist beer.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:51:21.424Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 108",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

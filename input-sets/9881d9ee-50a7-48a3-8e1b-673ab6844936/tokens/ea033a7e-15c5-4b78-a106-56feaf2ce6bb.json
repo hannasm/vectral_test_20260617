@@ -1,0 +1,13 @@
+{
+  "id": "ea033a7e-15c5-4b78-a106-56feaf2ce6bb",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "In the Sun, with a 16-million-kelvin core, hydrogen fuses to form helium in the proton–proton chain reaction:\n\n41H → 22H + 2e+ + 2νe(2 x 0.4 MeV)\n2e+ + 2e− → 2γ (2 x 1.0 MeV)\n21H + 22H → 23He + 2γ (2 x 5.5 MeV)\n23He → 4He + 21H (12.9 MeV)\nThere are a couple other paths, in which 3He and 4He combine to form 7Be, which eventually (with the addition of another proton) yields two 4He, a gain of one.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:00:32.146Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Star chunk 398",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

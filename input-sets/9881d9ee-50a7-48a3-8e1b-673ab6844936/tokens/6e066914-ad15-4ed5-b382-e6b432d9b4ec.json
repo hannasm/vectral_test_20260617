@@ -1,0 +1,13 @@
+{
+  "id": "6e066914-ad15-4ed5-b382-e6b432d9b4ec",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "==== Geographic information systems ====\n\nGeographic information systems (GIS) store information about the Earth for accurate, automated retrieval by a computer, appropriate to the information's purpose.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:44:04.751Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Geography chunk 107",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

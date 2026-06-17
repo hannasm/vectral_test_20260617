@@ -1,0 +1,13 @@
+{
+  "id": "4feaf340-adfe-432a-8823-498b8152c95d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The chemical equation for alkalinity in seawater is:\n\nAT = [HCO3−] + 2[CO32-] + [B(OH)4−]\nThe growth of phytoplankton in surface ocean waters leads to the conversion of some bicarbonate and carbonate ions into organic matter.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:56:21.288Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 310",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

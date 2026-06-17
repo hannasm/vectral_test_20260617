@@ -1,0 +1,13 @@
+{
+  "id": "cc16b9fc-9519-4d04-beb8-f8c85b536766",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Sea ice ===\n\nSeawater with a typical salinity of 35‰ has a freezing point of about −1.8 °C (28.8 °F).",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:54:02.193Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 208",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

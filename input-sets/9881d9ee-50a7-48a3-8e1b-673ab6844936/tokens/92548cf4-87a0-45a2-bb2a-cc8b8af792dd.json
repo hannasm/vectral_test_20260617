@@ -1,0 +1,13 @@
+{
+  "id": "92548cf4-87a0-45a2-bb2a-cc8b8af792dd",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "In particular, the SDSS employed the Petrosian magnitude in the R-band (658 nm, in the red part of the visible spectrum) to ensure that the brightness flux of a galaxy would be captured as much as possible while counteracting the effects of background noise.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:47.413Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 229",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

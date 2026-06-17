@@ -1,0 +1,13 @@
+{
+  "id": "13b3e555-ba6d-4a5f-9a3c-33c83ac5adb2",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Saccharomyces yeasts have been genetically engineered to ferment xylose, one of the major fermentable sugars present in cellulosic biomasses, such as agriculture residues, paper wastes, and wood chips.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:52:01.270Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 164",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

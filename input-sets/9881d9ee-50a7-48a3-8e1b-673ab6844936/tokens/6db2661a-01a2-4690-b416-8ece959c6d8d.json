@@ -1,0 +1,13 @@
+{
+  "id": "6db2661a-01a2-4690-b416-8ece959c6d8d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The word elephant appears in Middle English as olyfaunt in c. 1300 and was borrowed from Old French oliphant in the 12th century.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:27:17.709Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Elephant chunk 26",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

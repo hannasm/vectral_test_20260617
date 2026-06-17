@@ -1,0 +1,13 @@
+{
+  "id": "b8ada62b-d80f-4b5a-b5dd-fed7d75dc1dc",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Speed of gravity ===\n\nIn October 2017, the LIGO and Virgo interferometer detectors received gravitational wave signals 2 seconds before gamma ray satellites and optical telescopes seeing signals from the same direction, from a source about 130 million light-years away.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:10:30.981Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 170",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

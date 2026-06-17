@@ -1,0 +1,13 @@
+{
+  "id": "de251831-b798-40f0-a007-9a2509dab186",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Web sites such as Index Fungorum, Fungal Names, and MycoBank are officially recognized nomenclatural repositories and list current names of fungal species (with cross-references to older synonyms).",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:45:58.277Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Fungus chunk 204",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "34c3e65c-b81d-4efa-b770-39e920cad43e",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "This depends on the temperature: in the tropics the warm surface layer of about 100 m is quite stable and does not mix much with deeper water, while near the poles winter cooling and storms makes the surface layer denser and it mixes to great depth and then stratifies again in summer.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:53:55.579Z",
+  "schemaVersion": 1,
+  "displayName": "geography - Ocean chunk 203",
+  "isRagChunk": true,
+  "tags": [
+    "geography"
+  ]
+}

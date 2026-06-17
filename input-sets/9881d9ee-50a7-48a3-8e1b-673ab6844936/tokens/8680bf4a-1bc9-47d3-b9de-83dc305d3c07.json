@@ -1,0 +1,13 @@
+{
+  "id": "8680bf4a-1bc9-47d3-b9de-83dc305d3c07",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Water photolysis ===\n\nLinear electron transport through a photosystem will leave the reaction center of that photosystem oxidized. Elevating another electron will first require re-reduction of the reaction center.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:33:29.954Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Photosynthesis chunk 83",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

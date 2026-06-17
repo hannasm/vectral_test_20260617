@@ -1,0 +1,13 @@
+{
+  "id": "65d1ef0c-c3a5-4481-98c1-fd86a047bee4",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "{\\displaystyle V(x)={\\frac {1}{2}}m\\omega ^{2}x^{2}.}\n  \n\nThis problem can either be treated by directly solving the Schrödinger equation, which is not trivial, or by using the more elegant \"ladder method\" first proposed by Paul Dirac.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:37.402Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 136",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cff36f40-f82e-462e-87a7-410486fe50b6",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "A \"normal\" radio galaxy is defined by where the radio energy source is not a supermassive black hole or monster neutron star; instead, its emissions arise from synchrotron radiation produced by relativistic electrons accelerated by supernova.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:08.186Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 180",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

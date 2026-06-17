@@ -1,0 +1,13 @@
+{
+  "id": "4611c1e2-00fd-4e63-ad78-f8eb4699c8b0",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The dog (Canis familiaris or Canis lupus familiaris) is a domesticated descendant of wolves. Also called the domestic dog, it was selectively bred during the Late Pleistocene by hunter-gatherers.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:25:55.215Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Dog chunk 1",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

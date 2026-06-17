@@ -1,0 +1,13 @@
+{
+  "id": "fcde0afe-7975-4a84-a830-d5abd384705d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "But this allowed him to come to an astounding conclusion we take for granted today: the gravity of the Earth on the Moon is the same as the gravity of the Earth on an apple:\n  \n    \n      \n        \n          M\n          \n            earth\n          \n        \n        ∝\n        \n          a\n          \n            apple\n          \n        \n        \n          R\n          \n            radius of earth\n          \n          \n            2\n          \n        \n        =\n        \n          a\n          \n            moon\n          \n        \n        \n          R\n          \n            lunar orbit\n          \n          \n            2\n          \n        \n      \n    \n    {\\displaystyle M_{\\text{earth}}\\propto a_{\\text{apple}}R_{\\text{radius of earth}}^{2}=a_{\\text{moon}}R_{\\text{lunar orbit}}^{2}}\n  \nUsing the values known at the time, Newton was able to verify this form of his law.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:09:18.130Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Gravity chunk 90",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

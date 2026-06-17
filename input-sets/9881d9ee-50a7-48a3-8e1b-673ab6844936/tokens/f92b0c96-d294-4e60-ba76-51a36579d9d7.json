@@ -1,0 +1,13 @@
+{
+  "id": "f92b0c96-d294-4e60-ba76-51a36579d9d7",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Forms deviating from the standard morphology usually have more specific names, such as \"bolete\", \"truffle\", \"puffball\", \"stinkhorn\", and \"morel\", and gilled mushrooms themselves are often called \"agarics\" in reference to their similarity to Agaricus or their order Agaricales.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:48:02.134Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Mushroom chunk 6",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

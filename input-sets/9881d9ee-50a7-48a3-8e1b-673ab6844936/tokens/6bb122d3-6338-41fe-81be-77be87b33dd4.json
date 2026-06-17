@@ -1,0 +1,13 @@
+{
+  "id": "6bb122d3-6338-41fe-81be-77be87b33dd4",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Active galaxy ===\n\nSome observable galaxies are classified as \"active\" if they contain an active galactic nucleus (AGN).",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:03:09.871Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 182",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

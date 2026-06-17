@@ -1,0 +1,13 @@
+{
+  "id": "9f5474dc-5b66-438d-91af-ab0a113cfe86",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "=== Time evolution of a quantum state ===\nThe time evolution of a quantum state is described by the Schrödinger equation:\n\n  \n    \n      \n        i\n        ℏ\n        \n          \n            ∂\n            \n              ∂\n              t\n            \n          \n        \n        ψ\n        (\n        t\n        )\n        =\n        H\n        ψ\n        (\n        t\n        )\n        .",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:12:23.362Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 58",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

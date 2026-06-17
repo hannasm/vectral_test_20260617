@@ -1,0 +1,13 @@
+{
+  "id": "28a15d3c-aa37-485b-9cb1-491f4a6fb7fa",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Most of the mass in a typical galaxy is in the form of dark matter, with only a few percent of that mass visible in the form of stars and nebulae.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:00:45.628Z",
+  "schemaVersion": 1,
+  "displayName": "astronomy - Galaxy chunk 4",
+  "isRagChunk": true,
+  "tags": [
+    "astronomy"
+  ]
+}

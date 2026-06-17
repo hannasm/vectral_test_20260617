@@ -1,0 +1,13 @@
+{
+  "id": "d8b7260e-3e95-4ac5-a4ff-210f967fc47d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The phase shifter on the upper arm is modelled as the unitary matrix \n  \n    \n      \n        P\n        =\n        \n          \n            (\n            \n              \n                \n                  1\n                \n                \n                  0\n                \n              \n              \n                \n                  0\n                \n                \n                  \n                    e\n                    \n                      i\n                      Δ\n                      Φ\n                    \n                  \n                \n              \n            \n            )\n          \n        \n      \n    \n    {\\displaystyle P={\\begin{pmatrix}1&0\\\\0&e^{i\\Delta \\Phi }\\end{pmatrix}}}\n  \n, which means that if the photon is on the \"upper\" path it will gain a relative phase of \n  \n    \n      \n        Δ\n        Φ\n      \n    \n    {\\displaystyle \\Delta \\Phi }\n  \n, and it will stay unchanged if it is in the lower path.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:13:47.885Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Quantum mechanics chunk 147",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

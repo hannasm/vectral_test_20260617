@@ -1,0 +1,13 @@
+{
+  "id": "1fa59f54-2ae8-4245-bb49-96600fae4d6e",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Early forms of historical writing mixed facts with mythological elements, such as the Epic of Gilgamesh from ancient Mesopotamia and the Odyssey, an ancient Greek text attributed to Homer.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:18:47.214Z",
+  "schemaVersion": 1,
+  "displayName": "history - History chunk 200",
+  "isRagChunk": true,
+  "tags": [
+    "history"
+  ]
+}

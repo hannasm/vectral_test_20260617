@@ -1,0 +1,13 @@
+{
+  "id": "e71357a8-9297-43a2-ba0a-78f09f2b681b",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The cyclic reaction is similar to that of the non-cyclic but differs in that it generates only ATP, and no reduced NADP (NADPH) is created.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:33:28.710Z",
+  "schemaVersion": 1,
+  "displayName": "plants - Photosynthesis chunk 80",
+  "isRagChunk": true,
+  "tags": [
+    "plants"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "d7c0b416-b294-41f5-a70b-06593e4613be",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "== Legacy ==\n\nAncient Rome is the progenitor of Western civilisation.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:31:39.702Z",
+  "schemaVersion": 1,
+  "displayName": "history - Ancient Rome chunk 600",
+  "isRagChunk": true,
+  "tags": [
+    "history"
+  ]
+}

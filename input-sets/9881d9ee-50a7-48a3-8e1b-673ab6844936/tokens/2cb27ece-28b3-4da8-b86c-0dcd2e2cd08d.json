@@ -1,0 +1,13 @@
+{
+  "id": "2cb27ece-28b3-4da8-b86c-0dcd2e2cd08d",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Fermentation can be done with this endogenous \"wild yeast\", but this procedure gives unpredictable results, which depend upon the exact types of yeast species present.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:51:31.737Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 123",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

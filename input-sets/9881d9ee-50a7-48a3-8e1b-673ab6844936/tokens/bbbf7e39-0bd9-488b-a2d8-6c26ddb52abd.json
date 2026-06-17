@@ -1,0 +1,13 @@
+{
+  "id": "bbbf7e39-0bd9-488b-a2d8-6c26ddb52abd",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "For example, in the study of the origin of the Earth, a physicist can reasonably model Earth's mass, temperature, and rate of rotation, as a function of time allowing the extrapolation forward or backward in time and so predict future or prior events.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T08:07:55.573Z",
+  "schemaVersion": 1,
+  "displayName": "physics - Physics chunk 197",
+  "isRagChunk": true,
+  "tags": [
+    "physics"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "aea0ad9a-5fb9-4b5a-880b-f9e858d7add5",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Some mammals have a large larynx and thus a low-pitched voice, namely the hammer-headed bat (Hypsignathus monstrosus) where the larynx can take up the entirety of the thoracic cavity while pushing the lungs, heart, and trachea into the abdomen.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:25:04.616Z",
+  "schemaVersion": 1,
+  "displayName": "mammals - Mammal chunk 184",
+  "isRagChunk": true,
+  "tags": [
+    "mammals"
+  ]
+}

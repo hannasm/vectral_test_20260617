@@ -1,0 +1,13 @@
+{
+  "id": "49948fa2-94f9-4c15-8c6a-8a1b692bdb15",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "The cells can survive freezing under certain conditions, with viability decreasing over time. In general, yeasts are grown in the laboratory on solid growth media or in liquid broths.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:50:26.682Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Yeast chunk 41",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

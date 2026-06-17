@@ -1,0 +1,13 @@
+{
+  "id": "cacf94ca-6acc-44f9-8dde-1995e4cf3418",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "text": "Molds used in cheese production are non-toxic and are thus safe for human consumption; however, mycotoxins (e.g., aflatoxins, roquefortine C, patulin, or others) may accumulate because of growth of other fungi during cheese ripening or storage.",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "createdAt": "2026-06-17T07:47:40.206Z",
+  "schemaVersion": 1,
+  "displayName": "fungus - Fungus chunk 350",
+  "isRagChunk": true,
+  "tags": [
+    "fungus"
+  ]
+}

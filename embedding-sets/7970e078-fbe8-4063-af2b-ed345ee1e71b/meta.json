@@ -1,0 +1,12 @@
+{
+  "id": "7970e078-fbe8-4063-af2b-ed345ee1e71b",
+  "inputSetId": "9881d9ee-50a7-48a3-8e1b-673ab6844936",
+  "modelId": "nvidia/llama-nemotron-embed-vl-1b-v2:free",
+  "dimensions": 1024,
+  "encodingFormat": "float",
+  "createdAt": "2026-06-18T00:24:11.935Z",
+  "createdBy": "90dc69370146bc0a12c66f95319f23432e740a54406fcd9070618ef375e9bd8a",
+  "status": "failed",
+  "schemaVersion": 1,
+  "error": "Invalid response format from OpenRouter embeddings API."
+}
